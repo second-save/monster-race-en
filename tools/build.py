@@ -84,9 +84,9 @@ def event_blocks(T):
     ids = {}
     for i, u in enumerate(json.load(open(R + '/script/event.ja.json'))):
         for at in u['at']: ids[at] = text.enc(wrap.wrap(T[f'E{i}'])) if u['ja'] else b''
-    T1 = kana1(); out = []; big = tot = 0
-    for i, b in enumerate(text.events()):
-        h = struct.unpack('<12I', b[:48]); new = {}
+    T1 = kana1(); out = []; big = tot = 0; ev = text.events(); tiles = gfx.tilesets([text.section(b, 0) for b in ev])
+    for i, b in enumerate(ev):
+        h = struct.unpack('<12I', b[:48]); new = {0: tiles[text.section(b, 0)]}
         for k in (3, 5):
             n = len(text.unpack(text.section(b, k)))
             new[k] = text.pack([ids[f'{i}{"AB"[k == 5]}{j}'] for j in range(n)]); big = max(big, len(new[k]))
@@ -132,8 +132,8 @@ def main():
         msg = text.pack([text.enc(wrap.wrap(T[f'M{i}'])) if m else b'' for i, m in enumerate(ms)])
         print(f'messages {len(msg)} / 30720 bytes, cave {engine.CAVE_END - e.cave} left'); assert len(msg) <= 30720
         ev, extra = events(disc, event_blocks(T))
-        repl = {'/SLPM_861.43': bytes(e.d), '/DATA/MESSAGE.BIN': msg, '/DATA/EVENT.BIN': ev, '/DATA/FONT.BIN': engine.font(rd('FONT.BIN'))}
-        gfx.apply(repl, rd); out = R + '/build/monster-race-en.bin'
+        repl = {'/DATA/MESSAGE.BIN': msg, '/DATA/EVENT.BIN': ev, '/DATA/FONT.BIN': engine.font(rd('FONT.BIN'))}
+        gfx.apply(repl, rd, e); repl['/SLPM_861.43'] = bytes(e.d); out = R + '/build/monster-race-en.bin'
     if os.path.exists(out): os.remove(out)
     subprocess.run(['cp', '-c', os.path.realpath(ROM), out], check=True); os.chmod(out, 0o644)
     clone = Disc(out); clone.patch(out, repl)
