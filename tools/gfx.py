@@ -156,14 +156,16 @@ def cup_sheets(r):
             relabel(p, list(zip(f, (('MO', 'RR', 'IS', 'ON') if i == 0 else ('BI', 'LL', "Y'", 'S')) + ('CUP',))), 24, k=(13, 13))
         elif i in (1, 6):
             f = [(x + 6, y + 10, 50, 44) for x, y in ((1, 0), (64, 0), (128, 0), (192, 0), (1, 64))]
-            if i == 6: f = [(x + 5, y + 14, 56, 40) for x, y in ((1, 0), (72, 0), (144, 0), (1, 72))]
-            relabel(p, list(zip(f, ('SUE', 'T', 'OW', 'N', 'CUP') if i == 1 else ('LU', 'T', 'E', 'CUP'))), 24, light=i == 6,
+            if i == 6: f = [(x + 4, y + 14, 58, 40) for x, y in ((1, 0), (72, 0), (144, 0), (1, 72))]
+            if i == 6:
+                for x, y, w, h in f: p.wipe((x, y, w, h), light=True, k=(11, 11), t=14); p.wipe((x, y, w, h), k=(9, 9), t=14)
+            relabel(p, list(zip(f, ('SUE', 'T', 'OW', 'N', 'CUP') if i == 1 else ('LU', 'T', 'E', 'CUP'), [{'at': (b[0] + b[2] / 2, b[1] + b[3] / 2 + (i == 6))} for b in f])), 24, light=i == 6,
                     col=(248, 248, 240) if i == 6 else DARK, edge=(56, 48, 72) if i == 6 else None, maxw=44, k=(11, 11))
         elif i == 2:
             f = [(x + 18, y + 4, 28, 22) for x, y in ((1, 0), (72, 0), (144, 0), (1, 56), (72, 56), (144, 56), (1, 112))]
             p.wipe((14, 119, 44, 20), t=20); relabel(p, list(zip(f, ('G', 'RE', 'A', 'TE', 'S', 'T', 'CUP'))), 17, t=22, grow=1)
         elif i in (3, 10):
-            f = [(x + 10, 10, 25, 34) for x in (48, 96, 144, 192)] + [(10, 65, 25, 38)]
+            f = [(x + 10, 10, 25, 34) for x in (48, 96, 144, 192)] + [(10, 65, 26, 38)]
             relabel(p, list(zip(f, (('I', 'SS', 'I', 'E') if i == 3 else ('HO', 'NE', 'S', 'T')) + ('CUP',))), 20, col=(120, 40, 40) if i == 3 else (40, 72, 80), maxw=27, paper=True)
         elif i == 5:
             p.wipe((14, 14, 216, 44), hit=lambda a: np.abs(a - (80, 88, 184)).sum(2) > 40, grow=1); p.draw('GOLDEN CUP', 121, 37, 38, GOLD, LIL, (40, 24, 0), maxw=196, track=1)
@@ -176,8 +178,8 @@ def cup_sheets(r):
             relabel(p, list(zip(f, ('O', 'RI', 'GI', 'N', 'CUP'))), 30, k=(17, 17))
         elif i == 11:
             q = P(i); p.erase((0, 0, 176, 104)); strip = np.full((48, 320), p.tr, np.uint8); keep = p.ix; p.ix = strip; p.hit = np.zeros(strip.shape, bool)
-            extrude(p, 'VERY BEST CUP', 158, 21, 44, 296, 5, track=2, skew=.2); s = p.ix; p.ix = keep; p.hit = np.zeros(keep.shape, bool)
-            p.ix[0:48, 1:160] = s[:, :159]; p.ix[56:104, 1:160] = s[:, 159:318]
+            extrude(p, 'VERY BEST CUP', 154, 21, 44, 296, 5, track=2, skew=.2); s = p.ix; p.ix = keep; p.hit = np.zeros(keep.shape, bool)
+            p.ix[0:48, 1:160] = s[:, :159]; p.ix[56:104, 1:160] = s[:, 152:311]   # the game overlaps the halves by 7 pixels
         p.save(); out.append(p.image())
     return out
 
@@ -256,7 +258,7 @@ SPR = 0x80082778
 LABEL = {29: 'Monster', 30: 'Speed', 31: 'Stamina', 32: 'Power', 33: 'Calm', 34: 'Traits', 35: 'To Next', 36: 'What now?', 37: 'Best Time', 38: 'Skill', 39: 'Level', 40: 'Info',
          41: 'Species', 42: 'Money', 43: 'Ability', 44: 'You', 45: 'Qty', 46: 'Group', 47: 'Items', 48: 'Records', 49: 'Player 1', 50: 'Player 2'}
 TERRAIN = ['Lawn', 'Bush', 'Sand', 'Stone', 'Swamp', 'Pond', 'Ice', 'Snow', 'Ashes', 'Lava', 'Hurdles', 'Iron', 'Torches', 'Balance', 'Bridge', 'Rocks', 'START', 'GOAL']
-ICON = {6: 'Gr', 7: 'St', 8: 'Wa', 9: 'Ic', 10: 'Fi', 11: 'Gu', 12: 'Ba', 13: 'Cl'}
+ICON = {6: 'Gr', 7: 'St', 8: 'Wa', 9: 'Ic', 10: 'Fi', 11: 'Ju', 12: 'Ba', 13: 'Gu'}
 
 
 def label_bits(t):
@@ -279,7 +281,7 @@ def parts(d, e):
     for i in LABEL: x, y, w, h = rects[i]; px[y:y + h, x:x + w] = 0
     rowsy = [88, 104, 120, 136, 152, 168, 184, 200]; lim = [128] * 5 + [104] * 2 + [96]; cur = [0] * 8
     for i in sorted(LABEL, key=lambda i: -width(LABEL[i])):
-        b = label_bits(LABEL[i])[:13]; w = b.shape[1]; w += -w % 4; k = next(k for k in range(8) if cur[k] + w <= lim[k]); x, y = cur[k], rowsy[k]; cur[k] += w
+        b = label_bits(LABEL[i])[1:14]; w = b.shape[1]; w += -w % 4; k = next(k for k in range(8) if cur[k] + w <= lim[k]); x, y = cur[k], rowsy[k]; cur[k] += w
         cy = rec(i)[3]; t = px[y:y + 13, x:x + b.shape[1]]; t[b == 1] = near(cy, (248, 248, 248)); t[b == 2] = near(cy, (24, 16, 24))
         e.write(SPR + 10 * i, struct.pack('<HHHHBB', 320 + x // 4, 256 + y, 0x170, cy, w, 13))
     x, y, w, h = rects[51]; px[y:y + h, x:x + w] = 0
@@ -373,6 +375,9 @@ def tilesets(secs):
 
 def apply(repl, rd, e):
     r = bytearray(rd('RACE.BIN')); cup_sheets(r); overview(r); repl['/DATA/RACE.BIN'] = bytes(r)
+    a = np.pad(mask_text('The End', ROUND, 19), 2); a = np.pad(a, (((24 - a.shape[0]) // 2, 0), ((112 - a.shape[1]) // 2, 0))); a = np.pad(a, ((0, 24 - a.shape[0]), (0, 112 - a.shape[1])))
+    v = np.where(a > .3, (6 + a * 9).astype(int), np.where(win(a, 3, 3, np.max) > .4, 1, 0)); v = np.where(a > .85, 15, v).reshape(-1, 2)
+    e.write(0x800802ac, (v[:, 0] | v[:, 1] << 4).astype(np.uint8).tobytes())   # last screen, 112 x 24 in the executable
     o = bytearray(rd('OPENGRP.BIN')); title(o); repl['/DATA/OPENGRP.BIN'] = bytes(o)
     c = bytearray(rd('BACKCG.BIN')); pages(c, rd('OPENGRP.BIN'), o); repl['/DATA/BACKCG.BIN'] = bytes(c)
     repl['/DATA/PARTS.BIN'] = parts(rd('PARTS.BIN'), e)

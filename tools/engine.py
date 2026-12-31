@@ -260,7 +260,7 @@ def names(e):
 
 
 def save_title(e):
-    """memory card title: built with the game's strings, then widened to fullwidth Shift-JIS (32 characters at most)"""
+    """memory card title: built with the game's strings, full-width digits and separators narrowed, then all widened to fullwidth Shift-JIS (32 characters at most)"""
     t = b''
     for i in range(96):
         c = chr(i + 0x20)
@@ -271,6 +271,28 @@ def save_title(e):
         sw ra, 16(sp)
         jal 0x8007de1c
         nop
+        move a0, s0
+        move a1, s0
+        col: lbu v0, 0(a0)
+        addiu a0, a0, 1
+        beqz v0, cold
+        addiu v1, v0, -0x81
+        sltiu v1, v1, 2
+        beqz v1, colp
+        nop
+        lbu v1, 0(a0)
+        addiu a0, a0, 1
+        addiu a2, zero, 0x82
+        beq v0, a2, colp
+        addiu v0, v1, -0x1f
+        addiu a2, zero, 0x40
+        beq v1, a2, colp
+        addiu v0, zero, 0x20
+        addiu v0, zero, 0x3a
+        colp: sb v0, 0(a1)
+        j col
+        addiu a1, a1, 1
+        cold: sb zero, 0(a1)
         jal 0x8007e01c
         move a0, s0
         sltiu v1, v0, 33

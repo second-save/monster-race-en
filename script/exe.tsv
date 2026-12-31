@@ -1,9 +1,10 @@
 # address, English. Literals only; the record tables are in tools/names.py and tools/tables.py
-800801e4	With you
+800801e4	Party
 800801f0	(Empty)
-80080200	With you
+80080200	Party
 800825f8	OK
 80082604	Load
+800a3e1c	Balance
 800a3e28	Jump
 800a3e34	Cry
 800a3e40	Habitat
@@ -37,6 +38,7 @@
 800a3ff4	Max Stamina
 800a4008	Calm
 800a4014	Speed
+800a4170	OK
 800a417c	Name it myself
 800a418c	%3w/%3w
 800a4198	Release
@@ -53,7 +55,7 @@
 800a4240	Portable
 800a424c	Slot 2
 800a4258	Slot 1
-800a4264	MonsterRace
+800a4264	MonsterRace 
 800a427c	Damaged
 800a428c	%02w:%02w
 800a4298	Play Time
