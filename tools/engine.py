@@ -115,6 +115,66 @@ def install(e):
         sh v1, 0(a2)""", 0x800111d0)
 
 
+def widths(e):
+    """places that centred or sized text as characters x 14 pixels"""
+    hi, lo = (e.wid + 0x8000) >> 16, e.wid & 0xffff
+    e.width = W = e.hook(f"""
+        move v0, zero
+        next: lbu v1, 0(a0)
+        addiu a0, a0, 1
+        beqz v1, end
+        sltiu t1, v1, 0x60
+        bnez t1, latin
+        addiu t2, v1, -0xc0
+        sltiu t1, t2, 0x20
+        bnez t1, latin
+        addiu v1, v1, -0x60
+        sltiu t1, v1, 0x20      ; control code
+        bnez t1, next
+        nop
+        addiu a0, a0, 1
+        j next
+        addiu v0, v0, 14
+        latin: lui t1, {hi}
+        addu t1, t1, v1
+        lbu t1, {lo - 32}(t1)
+        j next
+        addu v0, v0, t1
+        end: jr ra
+        nop""")
+    frame = """
+        addiu sp, sp, -24
+        sw ra, 16(sp)
+        sw a0, 20(sp)
+        jal 0x80011588
+        nop
+        lw a0, 20(sp)
+        jal %#x
+        nop
+        lw ra, 16(sp)
+        jr ra
+        addiu sp, sp, 24"""
+    cells7 = e.hook(f"""
+        addiu sp, sp, -24
+        sw ra, 16(sp)
+        jal {W:#x}
+        nop
+        lw ra, 16(sp)
+        addiu v0, v0, 6
+        addiu v1, zero, 7
+        divu v0, v1
+        mflo v0
+        jr ra
+        addiu sp, sp, 24""")
+    fmt_w, fmt_cells = e.hook(frame % W), e.hook(frame % cells7)
+    for a in (0x80013b3c, 0x80013c94, 0x80016748, 0x800169b4, 0x800355ac): e.code(a, f'jal {W:#x}')
+    e.code(0x80013b60, 'move a2, v0', 0x80013b78); e.code(0x80013ca4, 'nop', 0x80013cbc)      # race: names over the gauges
+    e.code(0x8001677c, 'move v1, s3', 0x8001679c); e.code(0x800169c0, 'move v1, v0', 0x800169d0)   # staff roll
+    e.code(0x80017a64, f'jal {fmt_w:#x}'); e.code(0x80017aa0, 'nop'); e.code(0x80017aac, 'move v1, v0', 0x80017ab8)
+    e.code(0x800355b4, 'move v1, v0', 0x800355bc)                                             # town names on the map
+    e.code(0x8001e450, f'jal {cells7:#x}'); e.code(0x80044bc4, f'jal {fmt_cells:#x}')         # choice box, race commentary
+
+
 def names(e):
     """Nicknames: 1 byte per character everywhere; saves and scripts hold 7 bytes. Name entry: Latin grid, 7 characters."""
     # (record7 -> name13): a name cut to 7 characters by the save becomes the full species name again (species at +7)
@@ -179,28 +239,16 @@ def names(e):
         end: jr ra
         nop""")
     e.code(call(e, 0x80016d84, 0x80016e00, 0x8007e0dc), f'jal {own:#x}')
-    w = e.hook(f"""
-        lui t0, 0x800a
-        addiu t0, t0, 0x61c8
-        move v0, zero
-        next: lbu v1, 0(t0)
-        addiu t0, t0, 1
-        beqz v1, end
-        sltiu t1, v1, 0xa0
-        bnez t1, low
-        nop
-        addiu v1, v1, -0x60
-        low: addiu v1, v1, -0x20
-        lui t1, {hi}
-        addu t1, t1, v1
-        lbu t1, {lo}(t1)
-        j next
-        addu v0, v0, t1
-        end: jr ra
-        nop""")
     N = 7
     e.code(0x80022758, 'nop'); e.code(0x80022f38, 'nop')                       # length = bytes, not bytes / 2
-    e.code(0x80022790, f'sltiu v0, a1, {N}'); e.code(0x800227b8, f'jal {w:#x}\nnop\nnop')
+    e.code(0x80022790, f'sltiu v0, a1, {N}'); e.code(0x800227ac, f'''
+        sw v0, 0x10(sp)
+        lui a0, 0x800a
+        jal {e.width:#x}
+        addiu a0, a0, 0x61c8
+        move a0, s0
+        sll a2, a2, 3
+        addu a2, a2, v0''')                                                     # cursor after the text
     e.code(0x80022d50, f'sltiu v0, v0, {N}'); e.code(0x80022d8c, f'addiu v1, zero, {N}')
     e.code(0x80022e4c, 'nop'); e.code(0x80022e54, 'nop')                       # voiced-mark keys are letters now
     e.code(0x80022f50, 'j 0x80022fa8\nnop'); e.code(0x80022fac, 'sb zero, -1(v0)')

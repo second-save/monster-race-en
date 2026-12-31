@@ -30,7 +30,7 @@ def enc_fmt(s):
 
 
 def exe(data, T):
-    e = engine.Exe(data); engine.install(e); engine.names(e); engine.save_title(e)
+    e = engine.Exe(data); engine.install(e); engine.widths(e); engine.names(e); engine.save_title(e)
     for i, s in enumerate(names.TOWN): fixed(e, 0x80082ae0 + 15 * i, 15, s)
     for i, s in enumerate(names.ROUND): fixed(e, 0x80082bdc + 17 * i, 17, s)
     for i in range(108): fixed(e, 0x80082c20 + 121 * i, 121, text.enc(wrap.wrap(T[f'D{i}'], lines=3)).replace(b'n', b'\n'))
