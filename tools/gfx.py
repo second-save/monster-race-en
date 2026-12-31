@@ -247,8 +247,8 @@ def pages(c, o0, o1):
         for (x, y, w, h), X, Y in (((0, 0, 256, 89), 32, 16), ((0, 90, 176, 68), 104, 90), ((0, 158, 84, 74), 37, 84)):
             m = ~q.clear[q.ix[y:y + h, x:x + w]]; L[Y:Y + h, X:X + w][m] = q.rgb((x, y, w, h))[m] * .7 + 57
     old, new = (L[..., 0] >= 0 for L in layer); p.put(0, 0, np.where(new[..., None], layer[1], bg), win(old.astype(int), 3, 3, np.max).astype(bool) | new); p.save()
-    p = Pic(c, 3 * 0x13000 + 0x200, 320, 240, c, 3 * 0x13000); b = (42, 18, 60, 31)
-    p.wipe(b, hit=lambda a: (np.abs(a - np.median(a, 1, keepdims=True)).sum(2) > 48), grow=2)
+    p = Pic(c, 3 * 0x13000 + 0x200, 320, 240, c, 3 * 0x13000)
+    for b in ((48, 18, 54, 16), (44, 34, 58, 16)): p.wipe(b, hit=lambda a: (np.abs(a - np.median(a, 1, keepdims=True)).sum(2) > 48), grow=2)
     p.draw('Species', 74, 26, 14, (24, 232, 128), edge=(16, 48, 144)); p.draw('Ability', 74, 41, 14, (240, 184, 48), edge=(16, 48, 144)); p.save()
     return a, p
 
@@ -381,6 +381,8 @@ def apply(repl, rd, e):
     o = bytearray(rd('OPENGRP.BIN')); title(o); repl['/DATA/OPENGRP.BIN'] = bytes(o)
     c = bytearray(rd('BACKCG.BIN')); pages(c, rd('OPENGRP.BIN'), o); repl['/DATA/BACKCG.BIN'] = bytes(c)
     repl['/DATA/PARTS.BIN'] = parts(rd('PARTS.BIN'), e)
+    m = bytearray(rd('MCX.BIN')); t = ''.join(chr(ord(c) + 0xfee0) if c != ' ' else '\u3000' for c in 'Monster Race PocketStation').encode('cp932')
+    m[4:68] = t.ljust(64, b'\0'); repl['/DATA/MCX.BIN'] = bytes(m)   # memory card title of the PocketStation application
 
 
 if __name__ == '__main__':

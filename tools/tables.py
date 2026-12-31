@@ -4,7 +4,7 @@ RESERVED = ['Dad', 'Mom', 'Kappy', 'Benio', 'Cindy', 'Senji', 'Layla', 'Ness', '
 GROUP = ['Group 1', 'Group 2', 'Group 3', 'Group 4', 'Group 5']                            # 80080a48 stride 13
 TRAINER = ['Batch', 'Kappy', 'Benio', 'Businessman', 'Office Lady', 'Race Maniac', 'Collector', 'Ponytail', 'Playboy', 'Villager', 'Rich Kid',
  'Cheerleader', 'Ex-Hero', 'Sneakers', 'Salaryman', 'Miss Issie', 'Traveler', 'Marie', 'Lowe', 'Izumi', 'Mana', 'Yuma', 'Hostess', 'Retired Boss',
- 'Stubborn Man', 'Villain', 'Shadow Boss', 'Leopardskin', 'Granny', 'Taro', 'Rigel', 'Kindergarten', 'Hermit', 'Ness', 'Yotsuoka', 'Spirit',
+ 'Stubborn Man', 'Villain', 'Shadow Boss', 'Leopardskin', 'Granny', 'Taro', 'Rigel', 'Preschooler', 'Hermit', 'Ness', 'Yotsuoka', 'Reiko',
  'Onozo', 'Miyumiyu', 'Teruteru', 'Urilucina', 'Back Garden', 'Matsunaga', 'Herahera', 'Iwayama', 'Kenji', 'Old Timer', 'Treasure Box']   # 8008a964 stride 13
 SKILL = [   # 8008acc4 stride 88: name 13 bytes, 2 data bytes, description 73 bytes
  ('Dash', 'Speed goes up,\nbut Calm goes down.'), ('Turbo', 'Speed goes way up,\nbut Power and Calm go down.'), ('Accelerate', 'Speed goes up a little.'),

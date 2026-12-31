@@ -1,0 +1,3 @@
+- emulator-qa: emu.py on PCSX-Redux without --sav writes to the shared memcard1.mcd beside the emulator; always pass a blank card.
+- platform-ps1: PCSX-Redux has no second pad connected by default; for versus modes patch the pad reader index to 0 in RAM.
+- graphics: a sprite built from two strips may overlap on screen (7 px here); measure positions in a shot before splitting a word over them.

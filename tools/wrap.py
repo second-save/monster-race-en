@@ -13,7 +13,7 @@ def expand(t):
     def f(m):
         k, n = m[1], int(m[2])
         if k in 'e': return ''
-        if k == 'h': return max(names.HERO, key=width)
+        if k == 'h': return 'M' * 7           # the player types up to 7 characters
         if k == 's': return 'MMMMMMMM'      # a monster nickname or a trainer name
         return VAR[k][n]
     return re.sub(r'\{([a-z])(\d+)\}', f, t).replace('{w}', '')
