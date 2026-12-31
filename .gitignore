@@ -1,0 +1,13 @@
+/rom/
+/build/
+/work/
+/dist/
+/release/
+/.venv/
+/Monster Race (Japan)/
+/tools/redux
+/tools/jpsxdec
+__pycache__/
+.DS_Store
+*.mcd
+*.sstate

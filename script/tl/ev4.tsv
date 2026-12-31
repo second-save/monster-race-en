@@ -1,0 +1,380 @@
+E1734	Welcome! This is the Monster Ranch!{p}We offer all sorts of services here, but only to customers who have monsters with them!{g}
+E1735	No way! I could never win!{p}Please! Don't be like that!{g}
+E1736	Huh? Wait, aren't you...{p}Aren't you {h0}, who won the {r2}?{g}
+E1737	Huh? What did you say?!{p}The winner of the {r2}?!{g}
+E1738	Hey, sorry to spring this on you, but I need you to win the {r3} for me!{p}And when you win, get me the {i5} they give as the prize!{p}Come on, please?
+E1739	No kidding? You mean it?!{g}
+E1740	Then let's go and get you signed up right now!{g}
+E1741	I'm counting on you!{g}
+E1742	I'm not giving up! Please! I'm really, really begging you! Won't you do it?
+E1743	I see... You can't... Guess I'll just have to give up...{p}Donna, Donna... Donna... Donna...{g}
+E1744	Oh? Did you change your mind?{p}All right! I knew you were a good guy!{g}
+E1745	I just know you can win!{g}
+E1746	Congratulations on your win!{g}
+E1747	Go south from here to reach {c3}.{p}Go through the north forest to reach {c2}.{g}
+E1748	Hey! If it isn't {h0}! I'm always watching you on TV!{p}With someone as famous as you, even the folks in this town...{p}wouldn't dare ask for a bet race, right?{g}
+E1749	Yeah, I figured.{g}
+E1750	What? They even challenged you?{p}Talk about reckless...{g}
+E1751	Until somebody finds a way to get to {c12} without passing through this town...{p}the folks here will just keep on challenging travelers to bet races.{g}
+E1752	I'm gonna practice monster racing a whole lot more...{p}and earn loads in bet races, and buy my mom and dad...{p}a great big house!{g}
+E1753	I'm not doing a bet race with you. I mean, there's no way I'd win!{g}
+E1754	Hey! If it isn't {h0}! I'm always watching you on TV!{p}With someone as famous as you, even the folks in this town wouldn't dare ask for a bet race, right?
+E1755	What? They even challenged you?{p}Talk about reckless...{g}
+E1756	Until somebody finds a way to get to {c12} without passing through this town...{p}I suppose the folks here will just keep on challenging travelers to bet races.{g}
+E1757	I'm gonna get way better at monster racing...{p}and earn loads in bet races, and buy my mom and dad...{p}a great big house!{g}
+E1758	{h0}! Is that you, {h0}?{g}
+E1759	Benio: Long time no see. It's Benio. We met in {c4}.{p}If I recall, you've earned the right to enter the {r11}.{p}So you should have no business in this town...{p}Oh, I see! They told you to bring the {i8} to the building in the south.{p}So you got the same treatment! They told me that too, you know.{p}And that's why I'm here looking for it.{p}Whoops! No time to stand around! I have to find it, and fast!{g}
+E1760	Benio: So you haven't found it yet either.{p}I'm still looking for it myself.{g}
+E1761	Benio: Hm? What's that over there...?{g}
+E1762	Benio: Excuse me a moment.{g}
+E1763	Benio: Found it! This is the {i8}, no doubt about it!{g}
+E1764	Benio: Yes! With this, I can get to {c12}!{g}
+E1765	Benio: {h0}! Let's go to the building in the south...{p}and hand over the {i8}!{g}
+E1766	Benio: That's odd... I can't find it anywhere.{p}It has to be somewhere in this house...{p}I'm just no good with things that aren't in my field guides.{p}If you want to get to {c12} too...{p}then help me look for it, will you?{g}
+E1767	Benio: Hey, long time no see.{g}
+E1768	Benio: You were on your way to {c12}? Then that means...{p}you're not entering this town's tournament?
+E1769	Benio: Well, that's a problem.{p}I'd lose my chance to challenge you.{p}I can't enter the {r11}, you see.{p}Hmm... What to do...{p}I know! You still haven't thanked me...{p}for that {t102}!{p}So accept my challenge, and we'll call it even!{p}Not a street race, though. I'd like a proper tournament race.{p}I think that's only fair, don't you?{g}
+E1770	Benio: I'm glad to hear it!{p}As it happens, I'm entering the {r10} too.{p}It was worth coming all this way.{g}
+E1771	Benio: I never lose to the same opponent twice.{p}In other words, this time I'm definitely going to win!{g}
+E1772	Patao: Long time no see!{p}I ended up tagging along with Benio, all the way to this town.{p}He just won't quit, will he? And he's such a sore loser...{p}He says if he loses to you this time, he'll give up for good.{p}So humor him, will you?{p}Though if you ask me, you'll win again.{g}
+E1773	{h0} found the {i8}!{e6}{g}
+E1774	{c10} here is famous for being the only town...{p}that connects to {c12}.{p}But long ago, it was famous for being the only town...{p}that connected to {c11}!{p}Hm? What's {c11}?{p}{c11} is the big island out in the sea, west of this town.{g}
+E1775	What? You've been to {c11}?{p}Don't tell me you had the {i25}?{g}
+E1776	I knew it...{p}These days, if you want to get to {c11}, using the {i25}...{p}is the only way.{g}
+E1777	Really? Then there must have been an earthquake, and I never noticed.{g}
+E1778	A few years ago, there was an earthquake in this town.{p}It left a big gaping hole in the rocky mountain to the west.{g}
+E1779	What? There's a hole in the rocky mountain? How did you cause an earthquake?{p}The {i25}... Wow, I never knew there was a tool like that.{g}
+E1780	{c10} here is famous for being the only town...{p}that connects to {c12}.{p}But long ago, it was famous for being the only town...{p}that connected to {c11}!{p}Hm? What's {c11}?{p}{c11} is the big island out in the sea, west of this town.{g}
+E1781	They say you need some kind of tool to get to {c11}.{g}
+E1782	Some cocky guy came to town the other day.{p}He said he had no business in a puny little town like this!{g}
+E1783	A boy came to town the other day.{p}My big brother says he can't stand him...{p}but he was really nice to me.{g}
+E1784	Some weirdo came to town the other day.{p}"You've got the face of a good monster racer," he goes!{p}The face of a good monster racer...?{p}What kind of face is that?!{g}
+E1785	It's just like my big brother says. That boy who came to town the other day...{p}did seem a little bit goofy.{g}
+E1786	{h0} found {i35}!{e17}{g}
+E1787	If you win the {r3}, you get the {i5}.{p}Every woman in this town dreams of having the {i5}.{g}
+E1788	What? You gave the {i5} away?{p}What a big heart you have!{g}
+E1789	I've entered the {r3} over and over to get the {i5}...{p}but I've never won a single race.{g}
+E1790	All right! Next year I'm going to win!{g}
+E1791	All right! Next year I'm going to win!{g}
+E1792	My little brother says he's getting hold of the {i5}...{p}What in the world is he planning to do?{g}
+E1793	You're going to enter the tournament...{p}and win the {i5} for us?{p}I'm so sorry about my brother. He just does as he pleases...{g}
+E1794	Thank you... Thank you so very much!{p}I'll never forget your kindness as long as I live.{g}
+E1795	What's up? Did you miss my face?{g}
+E1796	It was my little brother who asked you for that outrageous favor.{p}I'm truly sorry about that.{p}Thanks to you, it's going to be a lovely wedding.{g}
+E1797	Women all over the world dream of having the {i5}.{p}You can't just get one that easily!{g}
+E1798	Oh? You're the one who won this year's {r3}...{p}{h0}!{p}Could it be that you gave my brother the {i5}?{g}
+E1799	Thank you so much for something so beautiful.{g}
+E1800	What? That girl my brother grew up with?{p}Well, well... So she...{g}
+E1801	I'm going to make sure my sister has the best wedding ever.{p}And for that, I'll get the {i5} no matter what it takes!{g}
+E1802	Is he going to marry somebody...?{p}Why else would he want the {i5}...?{g}
+E1803	I don't mind staying home alone today, not one bit.{p}'Cause I get to sit back and watch the monster races!{g}
+E1804	Wow! You were so cool! The {m3} was amazing!{g}
+E1805	Congratulations on winning!{p}That's the {r2} champion for you!{g}
+E1806	When we were young, {t54} was all the rage.{p}I wonder what's all the rage these days.{g}
+E1807	A young brother and sister live in the south of town.{p}They lost their parents long ago, and the sister raised her brother...{p}all on her own, she did.{p}And now I hear she's getting married.{g}
+E1808	When we were young, {t54} was all the rage.{p}I wonder what's all the rage these days.{g}
+E1809	A young brother and sister live in the south of town.{p}The sister is getting married soon, you know.{p}They've always been such a close pair...{p}The boy is going to be lonely, I expect.{g}
+E1810	Do you use the Mix Shop?
+E1811	I knew it.{p}Nobody could win the {r2} without it.{g}
+E1812	I hear there are monsters you can only get by mixing.{p}You didn't even know that...{p}and you still won the {r2}?{g}
+E1813	Do you use the Mix Shop?{p}Heh, of course you do!{p}Nobody could win all those tournaments without it!{g}
+E1814	Do you ever do versus races?
+E1815	I knew it.{p}Nobody could win the {r2} without them.{g}
+E1816	It's important to find out how good you are in a versus race.{p}You should give it a try sometime.{g}
+E1817	...Heh, of course you do!{p}Nobody could win all those tournaments without them!{g}
+E1818	{h0} found {i37}!{e17}{g}
+E1819	Do you ever do versus races?{g}
+E1820	Off to a faraway town in a single bound!{p}Wouldn't it be great to have a tool like that?{g}
+E1821	You're collecting photos of monsters from all over the world?{p}Show me too when you've got them all, OK?{g}
+E1822	You just might be a monster racing genius.{g}
+E1823	Collecting photos of monsters from all over the world...{p}That's amazing!{g}
+E1824	You're {h0}, the {r2} champion!{p}My daughter was looking for you.{g}
+E1825	It seems my daughter asked you for quite a favor.{p}I'm sorry about that.{g}
+E1826	The tool my daughter gave you is sure to come in handy.{p}So please, do give it a try.{g}
+E1827	I'm sure you can win, {h0}!{p}Good luck!{g}
+E1828	Keep it up and win race after race!{g}
+E1829	I'm so glad I asked you, {h0}.{p}Anybody else might not have won.{g}
+E1830	There you are! What took you so long?!{p}Let's hurry up and get you signed up!{g}
+E1831	We'd like to enter the {r3}. Is that OK?{p}Not me. This guy here.{g}
+E1832	The {m3} at last!{p}Just win, whatever you do! That's all I've got to say.{g}
+E1833	That completes the paperwork.{g}
+E1834	Great! Now all you have to do is win the races.{g}
+E1835	You'd better win this.{p}If you really are the {r2} champion...{p}there's no way you'd lose in a place like this.{g}
+E1836	I just know you're going to win.{p}After all, you're the one who won the {r2}!{g}
+E1837	I wonder who's going to get the {i5}...{p}Ooh, the suspense is killing me!{g}
+E1838	Now that you've come this far, you can't lose!{p}Two more! You've got to win them!{g}
+E1839	You know the {i5} they give to the {r3} champion?{p}They say it takes a whole year to make just one.{g}
+E1840	There's nothing more I can do for you.{p}You'll have to win the rest on your own.{g}
+E1841	My big brother Benio left home.{p}He loved monster racing...{p}so I thought I might find him at a tournament in some town.{p}But he's not here either.{g}
+E1842	This town's tournament has so many ladies in it. I like it!{g}
+E1843	Hey, hey! Pull yourself together!{g}
+E1844	If you go east from this town, you'll find {c4}.{p}Everyone there is so cheerful!{p}You should go and see it sometime.{g}
+E1845	Phew, that's a relief to hear.{g}
+E1846	You still need three more wins. It's too early to celebrate!{g}
+E1847	All right! Keep it up!{p}Two more to go! Hang in there!{g}
+E1848	Woo-hoo! Just one more win!{p}One more, and the {i5} is ours!{p}Make sure your monsters are rested before the {m3}!{g}
+E1849	At last, we have this year's {r3} champion!{p}It's {h0} from {c0}!{p}As the winner's prize, {h0} receives...{p}the {i5}!{g}
+E1850	{h0} got the {i5}!{e6}{g}
+E1851	I knew I picked the right man!{p}Now, just like you promised, I'll be taking that.{g}
+E1852	{h0} gave the {i5} to the boy!{e17}{p}All right! I'm off to give this to my sister right now!{p}{h0}! Thanks, I mean it!{p}If you ever get lonely, come and see me anytime!{g}
+E1853	You really are too nice for your own good.{p}Imagine giving away the {i5}!{g}
+E1854	It's still a long, long way to {c12}...{p}but don't lose heart! Hang in there!{g}
+E1855	Are you going to continue your journey?
+E1856	Then you might run into my big brother Benio in some town.{g}
+E1857	Oh... I see.{g}
+E1858	At this rate, you'll win every tournament there is.{g}
+E1859	At last, someone from this town has got the {i5}.{p}I'm so very glad.{g}
+E1860	You're not going to go and lose in {m0}, are you?
+E1861	I wonder who's going to get the {i5}...{p}Ooh... The suspense is killing me...{g}
+E1862	A wedding with the {i5} in your hair...{p}Ooh... I'm so jealous...{g}
+E1863	They've been giving the winner the {i5}...{p}for some ten years now...{p}but not one person from this town has ever got hold of it.{g}
+E1864	This town's tournament has so many ladies in it. I like it!{g}
+E1865	I thought it'd be an easy win with so many ladies in it...{p}but I'm the one who got beaten easily!{g}
+E1866	If you go east from this town, you'll find {c4}.{p}Every single person there is so cheerful!{p}You should go and see it sometime.{g}
+E1867	You're heading for {c12}, right?{p}Then the only way is east from here, through {c4}.{g}
+E1868	"Win the {i5} for me!"{p}They say that's how you propose in this town.{g}
+E1869	At last, we have this year's {r3} champion!{p}It's {h0} from {c2}!{p}As the winner's prize, {h0} receives...{p}the {i5}!{g}
+E1870	Would you like to enter the {r3}?
+E1871	{h0}, please accept this!{p}{h0} got the {i5}!{e6}{g}
+E1872	{c8} lies ahead.{g}
+E1873	The {r8} will be held soon.{p}Why not watch it as a souvenir of your trip?{g}
+E1874	Cindy, the Cindy, has been kidnapped!{p}The whole town is in a panic right now!{g}
+E1875	You're {h0}, the one who rescued Cindy!{p}Thanks to you, the panic in {c8} has died down.{g}
+E1876	South of here is {c2}...{p}and north of here is {c7}.{g}
+E1877	South of here is {c2}...{p}and north of here is {c7}.{g}
+E1878	South of here are Lou Mansion, Key Mansion...{p}and the monster capture area.{p}Farther south is {c2}, and to the west is {c8}.{g}
+E1879	But right now, the two bridges to the south and west are broken.{p}You can't get to {c2} or {c8}.{g}
+E1880	South of here are Lou Mansion, Key Mansion...{p}and the monster capture area.{p}Farther south is {c2}...{p}and to the west is {c8}.{g}
+E1881	At present, the two bridges to the south are broken.{p}You can't get to {c2} or {c8}.{g}
+E1882	{h0} picked up {i14}!{e52}{g}
+E1883	{h0} picked up {i65}!{e52}{g}
+E1884	{h0} picked up {i30}!{e52}{g}
+E1885	{h0} picked up {i60}!{e52}{g}
+E1886	{h0} picked up {i38}!{e52}{g}
+E1887	Maybe it's about time I went out for some bet races too.{g}
+E1888	I was just about to head out for some bet races...{p}and then the tournament started!{g}
+E1889	If the {r10} is over, that means...{p}the {r11} is about to start...{p}which means I can't make any more money on bet races this year...{g}
+E1890	When you win a tournament, sometimes you get a prize...{p}and sometimes you don't. Do you know why?{g}
+E1891	They say it's to get lots of people to enter.{p}The more people enter, the more the town grows!{g}
+E1892	Congratulations on winning the {r11}! I was so moved!{g}
+E1893	True to its name, {c11} is one trial after another.{p}Don't you take it lightly.{g}
+E1894	Oh! That's the {i26}, no mistake!{p}So you really are this year's {r10} champion...{p}{h0}!{p}All right! The {i25} is yours!{p}{h0} got the {i25}!{e6}{g}
+E1895	I don't mind giving the {i25} to {h0}.{p}I just want to make sure that you really are {h0}.{g}
+E1896	Huh? The {i25}? Yeah, I've got it.{p}But I can't just give it to you.{p}Only people who are good at monster racing may have it.{p}Wait... Are you {h0}?{p}You are {h0}, aren't you!{p}For {h0}, I'd gladly part with it!{p}But first, let me make sure you really are {h0}.{p}Let's see... Bring me the {i26}.{p}If you're {h0}, you're bound to have it.{g}
+E1897	I went to {c11} once, a long time ago.{p}But I couldn't get anywhere at all.{g}
+E1898	My dad can go to {c11}...{p}anytime he likes!{g}
+E1899	The fella who won last year's {r10}...{p}was from this very town, he was.{p}He's moved away since, but he came back the other day...{p}saying he'd left the {i8} behind somewhere.{g}
+E1900	Who'd have thought anyone would move away and forget the {i8}!{g}
+E1901	I hear the tournament prize is the {i26} from this year on.{p}So my old man...{p}never did get his {i8} in the end.{g}
+E1902	If only I were good at monster racing too, I'd enter the tournament...{p}and give my old man the {i26} as a present.{p}But alas, I'm hopeless at monster racing.{p}I do envy you, sonny.{g}
+E1903	The fella who lives near the shop...{p}said he went to {c11} a good while back.{p}But... how in the world did he get there?{g}
+E1904	The missus gave me the {i8} as a present!{g}
+E1905	On Water, that little one ought to be outstanding.{g}
+E1906	I'm glad you brought me the {i8}, dear...{p}but I can't thank you with all those monsters in tow.{p}Go to the Monster Ranch and leave one there.{g}
+E1907	That's it! That's the one!{p}Well then, I must give you your reward.{p}Here, take it.{p}{h0} got {t86}!{e6}{g}
+E1908	When you find it, come to my house.{p}I'll give you a monster you hardly ever see.{g}
+E1909	Say, sonny, could I ask you a little favor?
+E1910	I'd like you to look for the {i8}, last year's {r10} prize.{p}The one who won last year's {r10} has moved away...{p}but it seems he forgot to take it with him.{p}So the {i8} must still be somewhere in this town.{g}
+E1911	Oh, I see.{g}
+E1912	I can't wait to give my old man the {i8}.{g}
+E1913	Huh? How many monsters do I have?{p}Umm... One... Two...{p}Two or more, so that means I've got lots!{g}
+E1914	You have to win a whole lot to be the champion...{p}but hang in there!{g}
+E1915	Champion, huh... You're amazing.{p}What? I should just enter next year's tournament?{p}I've got no clue about stuff that far away!{g}
+E1916	Huh? How many monsters do I have?{p}Umm... One... Two...{p}More than two, so that means I've got lots!{g}
+E1917	You won all those races! You're amazing!{g}
+E1918	For some reason, the folks in this town don't like entering the tournament.{p}And they're so good at bet races, too.{g}
+E1919	What? You're going to {c11}?{p}When you get back, tell me what it was like!{g}
+E1920	There's a secret cave at the very end of {c11}, right?{p}You went to that cave too, of course?{g}
+E1921	For some reason, the folks in this town don't like entering the tournament.{p}And they're so good at bet races, too.{g}
+E1922	Make sure you use the little guy in your races!{g}
+E1923	And don't forget to leave a monster at the Monster Ranch first!{g}
+E1924	Oh! That's the {i17}!{p}Let me see it for a second.{g}
+E1925	Ta-daaah! There! Just like that!{p}The {i17} turns into {t36}!{p}Now, I'll give {t36} back to you.{p}{h0} got {t36}!{e6}{g}
+E1926	{h0} found {i39}!{e52}{g}
+E1927	The man looking for the {i17}? That's me.{p}If you ever get hold of the {i17}, bring it to me.{g}
+E1928	I hear you got hold of the {i17}!{p}Then why not bring it over to me?{p}I promise you won't regret it.{g}
+E1929	Hey! Hold it right there!{g}
+E1930	You think you can pass through here without even saying hello to us?{p}Not a chance!{p}This is the time of year when we make the most money, see.{p}Now then, what shall we take off you, little boy...?{g}
+E1931	Hey, we already asked that other boy...{p}but why don't we ask this one too, just in case?{g}
+E1932	Good point. Who knows if that other kid can really find it.{g}
+E1933	Hey! You there, kid! Bring us the {i8}!{p}Do that, and we'll let you through!{p}Word is it's lying around in some house in this town.{p}Find it and bring it here. That's all there is to it.{g}
+E1934	Besides you, there's another boy looking for the {i8}.{p}Find him, and search for it together.{g}
+E1935	Where's the {i8}?{p}You're not getting through until you bring it!{g}
+E1936	A boy with glasses? Nope... He hasn't come by yet.{g}
+E1937	The {i8} is on {c11} now?{p}Well, that's one troublesome place for it to end up.{p}But a deal's a deal. Until you bring me the {i8}...{p}you're not getting through here.{g}
+E1938	Oh! That's it! That's it! The {i8}, no mistake!{p}All right! A deal's a deal. We'll let you through!{p}Actually, we've got no more reason to hang around here anyway.{p}You're our last customer of the year, kid.{g}
+E1939	It's almost time for the {r11}. I'm rooting for you.{p}Good luck!{g}
+E1940	The other boy left, saying that a house in the north...{p}looked suspicious.{g}
+E1941	So that boy found the {i8} and was on his way here...{p}Maybe somebody attacked him along the way...{g}
+E1942	{c11} is an island where masters of monster racing live.{p}The stars of tournaments from long ago all gather there...{p}Or so I've heard.{g}
+E1943	That's it! That's it! That's the {i8}!{g}
+E1944	Go south from here to reach {c12}.{g}
+E1945	Go north from here to reach {c10}.{p}If you're not confident in your monster racing...{p}you'd better think twice before talking to the townspeople.{g}
+E1946	The {i8} has to be somewhere in this town.{p}That much is certain.{g}
+E1947	Show it to him too.{g}
+E1948	The biggest monster racing tournament in the world...{p}the {r11}, is about to begin!{g}
+E1949	Go south from here to reach {c12}.{p}The biggest monster racing tournament in the world...{p}the {r11}, is about to begin!{g}
+E1950	Go north from here to reach {c10}.{p}If you're not confident in your monster racing...{p}you'd better not talk to the townspeople.{g}
+E1951	You're {h0}, right?{p}A boy came by here just now.{p}He asked me to give {h0} a message if you came through.{p}He wants you to come to the empty house in the north.{p}So, that's that. Go and see him.{g}
+E1952	Heeey!{p}You haven't met that boy yet, have you?{p}I gave you the message, so go and see him!{g}
+E1953	Heeey!{p}You're entering the tournament, right?{p}Good luck!{g}
+E1954	Heeey!{p}The tournament's in full swing!{p}You shouldn't be hanging around here!{g}
+E1955	We let people through here, and in return...{p}we take all kinds of stuff off them.{p}Right now, with the {r11} coming up...{p}is when we make the most money.{g}
+E1956	He's a fan of yours.{p}So you get to pass through here for free.{g}
+E1957	If you win the {r11}...{p}you'll have won every tournament! Go for it!{g}
+E1958	You're not from this town, are you?{p}But don't you worry about that.{p}We welcome everybody here!{g}
+E1959	You're on a real winning streak! Keep it up to the end!{g}
+E1960	Hey, congrats on winning!{g}
+E1961	The boy who moved in next door a while ago...{p}He won't talk to anyone.{p}I wonder if he's plotting something...{g}
+E1962	You wouldn't think it to look at him, but Benio's good at monster racing.{g}
+E1963	Thank goodness it all ended without any trouble.{g}
+E1964	The house just south of this one is weird, isn't it?{p}My cousin Benio lives there.{g}
+E1965	Huh? What's Benio up to?{p}He said something about bringing an ancient monster back to life.{g}
+E1966	Benio: Patao! I finally did it!{p}I've succeeded in bringing {t102} back to life!{g}
+E1967	Patao: Whoa! Awesome! So this is {t102}!{p}First time I've ever seen one!{p}...Well, obviously.{p}So, what are you going to do with this monster?{p}Benio: You can have it, Patao.{p}I'm happy with the six in my first team.{p}Well then, take good care of {t102}!{g}
+E1968	Patao: "You can have it," he says...{g}
+E1969	Patao: It's not like I collect monsters...{p}As soon as he gets his research results, he's bored with it...{p}That's Benio for you, every single time.{g}
+E1970	Patao: I doubt Benio will just say "Sure, go ahead"...{p}but if I give it away behind his back, I'll never hear the end of it.{g}
+E1971	Patao: Hm? Is that the {i0}?{p}Do you collect monsters, by any chance?
+E1972	Patao: Well, that's perfect!{p}I was given this super rare monster.{p}But I don't really need it, so you can have it!{p}Then again, I'd feel bad giving it away without telling Benio...{p}Tell you what. If Benio says it's OK, it's yours.{p}Sorry, but could you go to the weird house just south of here...{p}and ask the guy inside whether you can have {t102}?{g}
+E1973	Patao: What? He's making you do something that hard for it?{p}He's got a really nasty streak, that guy.{g}
+E1974	Patao: Benio went to the shallows in the west.{p}I bet he's planning to race you there.{p}You've made it this far. Don't lose now!{g}
+E1975	Patao: I'm the one who named it "MrPata."{p}Good name, huh?{g}
+E1976	Patao: You beat Benio?! That's great!{p}Now I can finally give you {t102}.{p}Here, it's all yours.{g}
+E1977	...Or so I thought, but you've got six monsters with you!{p}Leave one at the Monster Ranch and come back.{g}
+E1978	{h0} got {t102}!{e6}{g}
+E1979	Patao: Then why are you carrying the {i0} around?{p}Don't confuse me like that!{g}
+E1980	Heh heh heh... It's perfect.{p}My research was not in vain, it seems.{p}If all goes to plan, my victory is assured.{p}Once I've won {r4}, next is the {r5}...{p}then the {r6}... I'll win one after another...{p}until at last I win the {r11}.{p}And once I've won the {r11}...{p}Hm? Who's there?!{g}
+E1981	So you were listening to me. Then I suppose you want to hear the rest.{p}I'll make an exception and tell you!{p}When I win the {r11}, from that moment on...{p}the whole world will be mine!{p}Why, you ask?{p}Because the strongest monster racer in the world is a hero.{p}Nobody scolds a hero, whatever he does. So he can do whatever he likes!{p}In short, the world belongs to the best monster racer in it.{p}Now then, starting with {r4}...{p}let the legend of my invincibility begin!{g}
+E1982	In this entire world, there's not one person...{p}who can beat me at monster racing!{g}
+E1983	Um...{p}Please enter {r4} and beat my big brother Benio!{p}I don't think there's any other way!{p}You're the only one who can stop him!{g}
+E1984	I'm begging you! Enter {r4}...{p}and stop my big brother Benio! Will you?
+E1985	Thank you so much!{p}I'll be watching the tournament on TV.{p}I don't want to see my brother the way he is now...{g}
+E1986	Ah...{p}Aaah...{p}Aaah-CHOO!{p}I'm sorry... I didn't quite catch that.{g}
+E1987	Huh? My big brother Benio's not here...{g}
+E1988	Oh... Hello... We met in {c3}, didn't we?{g}
+E1989	Oh... Hello... Nice to meet you.{g}
+E1990	I'm the little sister of Benio, who lives in this house.{p}I'd been looking for my brother all this time, and I finally found him...{p}but then I heard a rumor that he's plotting something bad...{p}What? It's not a rumor? It's really true?{p}Oh no...{g}
+E1991	What can I do to turn Benio back into the brother he used to be...?{g}
+E1992	Please stop my big brother Benio!{g}
+E1993	My big brother Benio is a master of monster racing.{p}You won't win unless you give it all you've got!{g}
+E1994	Your next race is against my big brother Benio.{p}Please, you have to win!{g}
+E1995	Benio: Hey, {h0}. Congratulations on winning the {r11}.{p}As your friend, I'm happy for you.{g}
+E1996	This guy keeps saying he's friends with {h0}...{p}but if you came here to see him, I guess it was true after all.{g}
+E1997	Benio: If I do this... and then do that...{p}That's odd... Why won't it work...?{g}
+E1998	Benio: Yes! It worked! I did it!{p}It's a huge success! I've brought {t102} back to life!{p}I have to tell Patao right away!{g}
+E1999	Benio: Did you want something from me?{p}Sorry, but I'm busy right now.{p}Some other time.{g}
+E2000	Benio: Now then, what shall I research next...?{g}
+E2001	Benio: {r4} starts very soon.{p}Well, do try your best, for what it's worth.{g}
+E2002	Benio: At your current level, you couldn't beat me in a lifetime.{g}
+E2003	Benio: If I raced you one more time, I'd be certain to win...{p}but I'll let you off.{g}
+E2004	Benio: What did you say? You want {t102}?{p}No way! That's the precious fruit of my research!{p}...That said, it belongs to Patao now.{p}Perhaps I'm in no position to say that much.{p}All right, let's do it this way!{p}If you're able to handle that monster...{p}then you may have it.{p}Race me and win, and I'll give you my approval.{p}Oh! I almost forgot to mention something important.{p}I only race people who have won {r4}.{p}So unless you win {r4}...{p}you can't race me. Got it?{g}
+E2005	Say, sonny, do you know about it?
+E2006	Oh, you do? That's all right, then.{g}
+E2007	You don't even know that?{p}Tsk! Now that won't do.{g}
+E2008	Eh? You want to hear the rest of the story?{p}Oh! Right you are! Sorry! Sorry!{g}
+E2009	Hmm...{p}Hahahaha! It's gone clean out of my head!{g}
+E2010	Well, don't sweat the details! That's what it all comes down to.{g}
+E2011	We've nothing much to offer you, but make yourself at home.{g}
+E2012	No use asking me. Ask this old fella here.{g}
+E2013	Hahahaha! He says he forgot! Well, I'll be!{g}
+E2014	Eh? You want to hear the rest of the story?{p}Oh! Right you are! Sorry! Sorry!{g}
+E2015	Hmm...{p}Hahahaha! It's gone clean out of my head!{g}
+E2016	Well, don't sweat the details! That's what it all comes down to.{g}
+E2017	We've nothing much to offer you, but make yourself at home.{g}
+E2018	Hahahaha! He says he forgot! Well, would you believe it!{g}
+E2019	I lost a bet race the other day...{p}and this guy took my {t96}...{g}
+E2020	This guy just won't stop moping about it.{p}City kids! They're such a pain!{g}
+E2021	This guy just won't stop moping about it.{p}City kids! They're such a pain!{g}
+E2022	Oh! You scared me! I thought you were my dad.{p}The weather's nice today, so if I don't play outside...{p}my dad gets mad at me.{g}
+E2023	While a monster racing tournament is on...{p}I don't get in trouble for staying home on a sunny day.{g}
+E2024	I don't really like playing outside.{p}But my dad keeps nagging me to go out and play...{g}
+E2025	She's a strange one.{p}However nice the weather is, she won't play outside.{g}
+E2026	The only time I can stand staying at home...{p}is when there's a monster racing tournament on.{g}
+E2027	Watching the tournament on TV...{p}makes me want to go out and catch monsters!{g}
+E2028	When there's a monster racing tournament on...{p}I don't get in trouble for not playing outside.{g}
+E2029	Oh! You scared me! I thought you were my dad.{p}The weather's nice today, so if I don't play outside...{p}I'll get in trouble.{g}
+E2030	She's a strange one.{p}However nice the weather is, she won't play outside.{g}
+E2031	The only time I can sit still at home...{p}is when I'm watching a monster racing tournament.{g}
+E2032	{h0} found {i42}!{e52}{g}
+E2033	Your opponent in the {m3} is a really creepy person.{p}I don't want someone like that to win! You've just got to beat him!{g}
+E2034	Would you like to enter {r4}?
+E2035	Hm? Haven't you signed up yet?{p}You can't race in {r4} until you've signed up at reception.{g}
+E2036	Talking to me won't start the race.{g}
+E2037	Keep it up in the next race too!{g}
+E2038	Next up is the {m3} at last.{p}You can win! I'm sure you can win!{g}
+E2039	That's amazing! Really amazing!{g}
+E2040	And this year's {r4} champion is...{p}{h0} from {c0}!{p}Really and truly! Really!{g}
+E2041	Benio: I can't believe it...{p}Someone who can beat me at monster racing...{p}When it comes to knowledge of monsters, I was clearly ahead...{p}So why...?{g}
+E2042	You were plotting something bad, Benio...{p}That's why you lost.{g}
+E2043	Benio: You...{g}
+E2044	You were plotting to use monster racing...{p}to do bad things...{p}But {h0} is different.{p}He enjoys monster racing.{p}That's the big difference between you two.{p}Benio: You can't win at monster racing...{p}if you're plotting something bad...?{p}None of my field guides said anything about that.{g}
+E2045	That's exactly what's wrong with you!{p}There are lots of important things that aren't in your field guides!{p}You dummy!{p}Benio: So that's how it is...{p}Until now, field guides were everything to me...{p}That's what I believed.{p}But I was wrong.{p}You're the first one to teach me something that's not in a field guide...{p}{h0}.{g}
+E2046	I think my big brother Benio understands now.{p}And it's all because you beat him for me!{p}Thank you so very much!{g}
+E2047	If that goes like this... and this goes like that...{p}Hmm, however I look at it, my plan is perfect.{g}
+E2048	If I win, the whole world will be in serious trouble.{p}But these people don't know that, and they come up to congratulate me!{p}Ignorance really is bliss.{g}
+E2049	I'm thinking about how to race in the {r11}.{p}Would you mind not talking to me?{p}What? I'm getting ahead of myself? What are you talking about?!{p}As if I'd lose in a tiny tournament like this!{g}
+E2050	It looks like you're my opponent in the {m3}.{p}Consider yourself lucky to be racing me.{g}
+E2051	It's the guy standing over there by the wall.{p}He's been staring at his field guide and grinning the whole time.{g}
+E2052	You did it! Congratulations!{g}
+E2053	Well done!{g}
+E2054	Hey, you! Where's your energy?! It's tournament time! What's the matter?!{g}
+E2055	If you want to get to {c12}, you'll have to go to {c6}.{g}
+E2056	I'd like to be happy about your win...{p}but I'm so much sadder that the tournament is ending...{p}I just... can't. I'm sorry...{g}
+E2057	It's tournament day, so I can stay up late and not get in trouble!{g}
+E2058	You know, this town's tournament is the fourth oldest in the world.{p}The oldest is the {r11}, right?{p}Then the next oldest is the {r2}, right?{p}And number three is the {r5}.{g}
+E2059	You're popular with the girls, aren't you?
+E2060	Yeah, I bet you are!{p}Anyone this good at monster racing would be!{p}But don't say it yourself!{g}
+E2061	That can't be true!{p}No way a guy this good at monster racing...{p}isn't popular!{g}
+E2062	Would you like to enter {r4}?
+E2063	I don't work here!{p}Everybody makes that mistake... Is it the clothes?{g}
+E2064	That makes five tournaments, and you've won them all.{p}You're one scary kid, you are.{g}
+E2065	I tried to go home, but {c5} was in such a panic...{p}that I couldn't get back in.{p}It seems Cindy was in {c5}...{p}to perform with Layla from the Aqua Circus.{g}
+E2066	Next is the {r5} in {c5}.{p}I hope the panic in {c5} has calmed down by then.{g}
+E2067	So Benio's not entering?{p}He's always doing research on monsters...{p}so I took it for granted that he'd enter...{p}What on earth is he doing all that research for?{g}
+E2068	What? You're going to race Benio now?{p}I don't know if he's any good...{p}but he sure knows a lot about monsters.{g}
+E2069	Hey, you! Where's your energy?!{p}It's tournament time! What's the matter with you?!{g}
+E2070	I'd like to be happy about your win...{p}but when I think that the tournament is ending, I get so sad...{p}that I just can't. I'm sorry...{g}
+E2071	You know, this town's tournament is the fourth oldest in the world.{p}The oldest is the {r11}, right?{p}Then the next oldest is the {r2}, right?{p}And number three is the {r5}.{g}
+E2072	I heard Cindy was in {c5}.{p}I guess she's gone by now...{g}
+E2073	Being that good at monster racing...{p}I bet the girls are crazy about you...{g}
+E2074	And this year's {r4} champion is...{p}{h0} from {c2}!{p}Really and truly! Really!{g}
+E2075	What? You just had a race with Benio?{p}So he does more than just research monsters.{g}
+E2076	"{r4}: starting soon, four sure!"{p}Looks like the racetrack isn't open yet...{g}
+E2077	The winner of this year's {r4} is...{p}{h0} from {c0}!{p}If you lost, better luck next year!{g}
+E2078	{h0} picked up {i62}!{e52}{g}
+E2079	{h0} picked up {i31}!{e52}{g}
+E2080	{h0} picked up {i41}!{e52}{g}
+E2081	They told me that anyone with the {i4} should come to the 2nd floor.{p}That's strange...{g}
+E2082	What? It's on the other side of that wall? Oh, is that so.{g}
+E2083	This place is so big, I can't remember what's where.{g}
+E2084	How is your Roller-Thru {i1} running?{g}
+E2085	This counter is only for customers with the {i4}.{g}
+E2086	Today only, customers with the {i4}...{p}get a free Roller-Thru {i1}!{g}
+E2087	With the Roller-Thru {i1}, just press the X button...{p}to zoom around anywhere you like!{g}
+E2088	I'm sure you'll love it.{g}
+E2089	The special offer for customers with the {i4} has ended.{g}
+E2090	How long are they going to keep me waiting?{g}
+E2091	Oh? I see you have the {i4} too.{p}Then please accept this Roller-Thru {i1}!{p}You received the Roller-Thru {i1}!{e6}{g}
+E2092	They told me that anyone with the {i4} should come to the 2nd floor.{p}That's strange...{g}
+E2093	What? It's on the other side of that wall? Oh, is that so.{g}
+E2094	The special offer for customers with the {i4} has ended.{g}
+E2095	Oh? I see you have the {i4} too.{p}Then please accept this Roller-Thru {i1}!{p}You got the Roller-Thru {i1}!{e6}{g}
+E2096	With the Roller-Thru {i1}, just press the X button...{p}to zoom around anywhere you like!{p}I'm sure you'll love it.{g}
+E2097	How long are they going to keep me waiting?{g}
+E2098	The members' counter is down those stairs.{g}
+E2099	The members' counter is down those stairs.{g}
+E2100	I'm sure Cindy would have loved to shop at this mall too.{g}
+E2101	I wonder if Cindy will ever come back to this town...{g}
+E2102	Why didn't she come...? Oh, Cindy...{g}
+E2103	Ever since you lost your parents, kid, you've been right here...{p}honing your skills, haven't you?{p}So you could win tournaments all over the world...{p}and become the hero of the world...{p}Go for it, kid! I'm rooting for you!{p}Don't you let all that hard work go to waste!{g}
+E2104	Winning the {r11}, becoming the hero of the world...{p}and giving your little brother and sister a happy life...{p}You're a really fine boy, you know that?{g}
+E2105	And I always looked forward to our little chats, kid...{g}
+E2106	{h0} picked up {i52}!{e52}{g}
+E2107	{h0} picked up {i59}!{e52}{g}
+E2108	{h0} picked up {i32}!{e52}{g}
+E2109	{h0} picked up {i33}!{e52}{g}
+E2110	{h0} picked up {i35}!{e52}{g}
+E2111	I heard that somewhere in this cave, there's a cliff...{p}you can walk on and be fine... But where could it be...?{g}
+E2112	What? You found the cliff you don't fall off? Lucky you...{g}
+E2113	With more and more tourists coming to this town...{p}our racetrack got bigger, and we even have tall buildings now.{p}And it's all thanks to Cindy!{g}

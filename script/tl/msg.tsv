@@ -1,0 +1,666 @@
+M0	Just when you got a new monster... You can't take any more along!{p}Let's leave your new monster at the Monster Ranch.{g}
+M1	{h0} won {s0} in the bet race!{g}
+M2	...or so it seemed, but the groups are full! There's no room to board it!{p}Aaargh! And after winning it fair and square!{g}
+M5	{h0} lost the bet race and had to hand over {s0} yen!{g}
+M6	{h0} lost the bet race and had to hand over {s0}!{g}
+M7	Hand over the {i53} and your opponent will let you off.{p}Hand over the {i53}?
+M8	Thanks to the {i53}, you didn't lose anything!{g}
+M9	Ah! {s1} is trying to get away!{p}Catch it?
+M10	You decided to let {s1} go!{g}
+M11	All right! Go, {s0}! Don't let it get away!{g}
+M12	Looks like {s1} has given up running!{p}Nice work, {s0}!{g}
+M13	The Monster Ranch is full.{p}It can't take any more monsters. Let's set this one free.{g}
+M14	What will you do with {s0}?
+M15	Give {s0} a name?
+M16	What will you call {s0}?{g}
+M17	Send {s0} to the Monster Ranch?
+M18	{s0} ran off toward the Monster Ranch!{g}
+M19	You get the feeling the Monster Ranch is full now...{g}
+M20	Which monster will you send to the Monster Ranch?
+M21	Which monster?
+M22	Darn! You lost sight of {s1}!{p}Oh well... Nothing you can do about it...{g}
+M23	{h1}: What do you want to do?
+M24	{s0} has this many monsters: {s1}
+M25	{s0} has this many monsters: {s1}
+M26	You only have one monster with you, so you can't give it away.{g}
+M27	{s0} already has 6 monsters, so you can't hand one over.{g}
+M28	You can only take up to 6 monsters with you!{g}
+M29	Your partner has only one monster, so you can't take it.{g}
+M30	Swap {s0} and {s1}.{p}Is that OK?
+M31	Swapped {s0} and {s1}!{g}
+M32	{s0} gave {s1} to {s2}!{g}
+M33	{s0} got {s1} from {s2}!{g}
+M34	{h1}: So, what'll we do?
+M35	{h1}: Is it my turn?
+M36	{h1}: My turn, huh?
+M37	Welcome!{p}This is the Monster Ranch!{g}
+M38	What can we do for you today?
+M39	You only have one monster with you, so you can't release it into the wild.{g}
+M40	We look forward to your next visit!{g}
+M42	Which monster?
+M43	{s0} Monsters: {s1}
+M44	A single group can hold only up to 50 monsters.{g}
+M45	You only have one monster with you, so you can't swap it.{g}
+M46	You can only take up to 6 monsters with you!{g}
+M48	Swapped {s0} and {s1}!{g}
+M49	{h0} left {s0} in {s1}!{g}
+M50	{h0} decided to take {s0} along again!{g}
+M51	We aren't boarding any monsters for you at the moment...{g}
+M52	There are no monsters in that group...{g}
+M53	Release {s0} into the wild. Is that OK?
+M54	{h0} released {s0} into the wild!{p}Take care, {s0}!{g}
+M55	Which group?
+M56	Change {s0}'s name.{p}Is that OK?
+M57	Current group: {s0}
+M58	You only have one monster with you, so you can't change the order!{g}
+M59	What will you do?
+M60	Hey! Welcome! This here's the street track!{p}Put simply, it's a place to test your skills.{p}How about it? Want to see what you're made of?
+M61	Pick any course you like.
+M62	Want to see what the course is like?
+M63	So you've seen enough of the course?
+M64	Then let's get this race started. Ready?
+M65	I'm rooting for you! Give it all you've got!{g}
+M66	You didn't break the record, but it was a good test of your skills, right?{p}Come back again!{g}
+M67	Drop by whenever you feel like it.{g}
+M68	Oh? Out to beat your own record, are you?{p}Set one that nobody can ever top!{g}
+M69	I'm expecting an even more amazing record next time!{g}
+M70	Whoa! Amazing! You beat your own record!{p}All right! I'll enter it right away!{g}
+M71	You couldn't beat the record, but it was a good test of your skills, right?{p}Come back again!{g}
+M72	That's incredible! You actually broke that record!{p}All right! I'll enter it right away!{g}
+M73	Don't settle for this record, though. Aim even higher!{p}Keep at it!{g}
+M74	Letting your opponent beat your record...{p}You really are down on your luck.{g}
+M75	W-Well, you can just beat it again! I'm counting on you!{g}
+M76	Monster★Race
+M77	Staff
+M78	Planning
+M79	Kiyotaka Tokunaga
+M80	Mineko Matsunaga
+M81	Shuji Sugihara
+M82	Tatsuro Yoshioka
+M83	Programming
+M84	Yukihiro Kitada
+M85	Sub-Programming
+M86	Masataka Kawasaki
+M87	Art
+M88	Kyoko Onoyama
+M89	Chiho Matsubara
+M90	Art Assistance
+M91	Kei Umeji
+M92	Character Design
+M93	An Hanuma
+M94	Emiko Hatanaka
+M95	Sound Director
+M96	Akihiro Teruta
+M97	Music
+M98	Akihiro Teruta
+M99	Chinatsu Okayasu
+M100	Kennosuke Suemura
+M101	Arrangement
+M102	Kennosuke Suemura
+M103	Satoshi Tajima
+M104	Sound Design
+M105	Masaki Kikuchi
+M106	Wakaba Ikumune
+M107	Software Manual
+M108	Yuka Nakata
+M109	Miyuki Kamei
+M110	Publicity
+M111	Hiroki Takatsu
+M112	Hitomi Yazawa
+M113	Promotion
+M114	Katsumi Rakuyama
+M115	Special Thanks
+M116	Tamio Kanaji
+M117	Reiko Ono
+M118	Tomohide Nakadai
+M119	Hiroyasu Shono
+M120	Tomofumi Komori
+M121	Hideki Suzuki
+M122	Studio Offside
+M123	Zero-Two
+M124	Director
+M125	Kenji Yoshida
+M126	Producer
+M127	Akira Goto
+M128	Dad: Wild monsters always run once spotted!
+M129	So you send your own monster after them!
+M130	When your monster passes it and pulls ahead...
+M131	The wild monster gives up and stops running!
+M132	And then you can catch it!
+M133	But lose sight of it and you've lost!
+M134	That's odd... I just can't overtake it...
+M135	And I wanted to give {h0} a monster...
+M136	This monster may not be able to catch it...
+M137	All right! Time to swap!
+M138	There! Swap! Stop, {t0}!
+M139	Go, {t2}! I'm counting on you!
+M140	Oh! The terrain changed to Grass!
+M141	Grass is {t2}'s best terrain!
+M142	It seems to be getting tired... Now's my chance!
+M143	{t4} gave up! Nice work, {t2}!
+M144	Senji: Wild monsters bolt once they're spotted.
+M145	So you have your own monster chase them.
+M146	When your monster passes it and pulls ahead...
+M147	The wild monster gives up running.
+M148	Then you win! You get to catch the monster.
+M149	But lose sight of it, and you've lost.
+M150	...{t2} is bad on Sand, so it's slow here.
+M151	All right! Time to swap.
+M152	The one that's good on Sand is...
+M153	{t0}! With {t0}, I can't lose!
+M154	Stop, {t2}! Swap with {t0}!
+M155	Go, {t0}! Overtake {t4}!
+M156	Oh! The terrain changed to Stone!
+M157	Stone is {t0}'s very best terrain.
+M158	It seems to be getting tired... Now's my chance!
+M159	{t4} gave up! Nice work, {t0}!
+M160	You don't have any items to use...{g}
+M161	You don't have a single monster with you...{g}
+M165	You have no monsters with you, so you can't use this.{g}
+M166	All the monsters with you perked right up!{e52}{g}
+M167	Hmm... Nothing happens...{g}
+M168	Throw this item away? Don't even think about it!{g}
+M169	You're really throwing it away. Is that OK?
+M170	{h0} threw away the {s0}!{g}
+M171	These are the signs of a monster about to evolve!{p}Will you watch over {s0} as it evolves?
+M172	The {i66} turned into a {i68}!{e7}{g}
+M173	But... you can't carry any more items...{p}Oh well. You'll have to give it up.{g}
+M174	You can't carry any more items...{p}So you asked the shop clerk to hold on to it for you!{g}
+M175	The {s0} has worn off...{g}
+M176	Which monster's Stamina will you restore?
+M177	{s0} is already full of energy.{g}
+M178	{s0} recovered {s1} Stamina!{e16}{g}
+M179	Which monster's Level will you raise?
+M180	{s0}'s {s1} can't go any higher.{g}
+M181	{s0} is now Level {s1}!{e11}{g}
+M182	Which monster's {s0} will you raise?
+M183	{s0}'s {s1} went up by {s2}!{e16}{g}
+M184	Which monster's stats will you raise?
+M185	{s0}'s {s1} went up by 1!{e16}{g}
+M186	None of your monsters are tired.{g}
+M187	Let's perk up all the monsters with you.{g}
+M188	Contacting the Monster Ranch.{g}
+M189	Which monster will you rename?
+M190	Which monster will you evolve?
+M191	Whoa! {s0} is quivering all over!{g}
+M192	{s0} evolved into {s1}!{e92}{g}
+M193	Let's have some items delivered.{g}
+M194	The monsters with you will gain experience little by little.{g}
+M195	The {s0} is already in use.{g}
+M196	All your monsters will gain experience in the next race.{g}
+M197	This doesn't look like a place where monsters live.{g}
+M198	Huh? A monster appeared!{g}
+M199	You don't have the Roller-Thru {i1}.{p}Using the {i64} won't have any effect.{g}
+M200	Your Roller-Thru {i1} got a whole lot faster!{g}
+M201	After a while, the {i66} will turn into a {i68}{p}and sell for a higher price.{g}
+M202	You can't use the {i68}.{p}Take it to a shop and it will sell for more{p}than you paid for the {i66}.{g}
+M203	The {s0} is about to start. Is that OK?
+M204	Please speak to me when you are ready.{g}
+M205	Would you like to see what the course is like?
+M206	The race is about to begin. Is that OK?
+M207	Then please come this way!{g}
+M208	{h0} found {s0} yen!{e7}{g}
+M209	These are all the monsters you can catch in this area.{g}
+M210	But...{p}Oh no! They can't board any more!{p}Oh well... You'll have to give it up.{g}
+M211	{h0} picked up the {s0}!{e52}{g}
+M212	{s0} gave up on evolving!{g}
+M213	{s0} can now use {s1}!{g}
+M214	Ah! {s0} is trying to get away!{p}Catch it?
+M215	You decided to let {s0} go!{g}
+M216	Ah! You've never seen this monster before!{g}
+M217	That's {s0}! Catch it?
+M218	You don't have {s0} yet.{p}Catch it?
+M219	{i69} changed to {i70}!{g}
+M220	{i70} changed to {i69}!{g}
+M221	As {h1}'s dad was asking him
+M222	to sign him up for the tournament,
+M223	at that very same moment,
+M224	his mind set on a journey,
+M225	there was another boy...
+M226	Easy-peasy!{g}
+M227	Is that all you've got...?{g}
+M228	Piece of cake, piece of cake.{g}
+M229	If you want to train monsters, nothing beats the street track.{g}
+M230	You've got a long way to go, kiddo.{g}
+M231	Quit staring at me when you're such a weakling!{g}
+M232	I thought you'd put up more of a fight. How disappointing...{g}
+M233	Hah! You're no match for me!{g}
+M234	I should've put a bet on this one.{g}
+M235	Winning sure does feel good!{g}
+M236	I did it! I beat {h0}!{g}
+M237	No way! I actually won!{g}
+M238	Aww, you're still just a cute little beginner.{g}
+M239	You're still just a kid.{g}
+M240	I've got a real talent for monster racing, too!{g}
+M241	I didn't get this old for nothing!{g}
+M242	Are all those trophies borrowed or something?{g}
+M243	I told ye I had the skills, didn't I?{g}
+M244	Oh, very well. I suppose I'll tell ye about my discovery.{g}
+M245	Drifter 19
+M246	Drifter 20
+M247	Drifter 21
+M248	Too bad for you.{p}You've no chances left. Best turn back now.{g}
+M276	Easy as pie!{g}
+M277	Heh, no sweat.{g}
+M278	Yahoo! This is why I can't quit bet racing!{g}
+M279	Hey, don't feel bad. I'm just that good.{g}
+M280	Hmph! That's how it's done.{g}
+M281	See? I told you so.{g}
+M282	Man, you're weak! You're no match for me, bro!{g}
+M283	Was I a little too good for you?{g}
+M284	If I ever lost to you, I'd be finished.{g}
+M285	I just keep winning, don't ask me why. That's why I can't quit.{g}
+M286	You're still green, dear.{g}
+M287	Next time, bring something better to hand over.{g}
+M288	Bet Race 12
+M289	Bet Race 13
+M290	What? So were all your wins just flukes?{g}
+M291	With all those trophies, I figured you'd be better than this.{p}What a letdown.{g}
+M292	Hah hah hah!{p}I won't be losing to you youngsters just yet!
+M293	I did it! I won!{g}
+M294	No matter how many tournaments you've won,{p}that doesn't mean you can win a bet race.{g}
+M295	This is why I just can't quit bet racing!{g}
+M296	Bet Race 20
+M336	Well, I won, but you did race me.{p}I guess I'll tell you anyway.{g}
+M337	I'm just too strong, that's all. No need to feel down.{g}
+M338	Never underestimate a wandering street racer!{g}
+M339	Would you quit staring at me when you're such a weakling!{g}
+M340	Looks like that was a waste of time.{g}
+M341	I won, but don't worry. I'll still tell you.{g}
+M342	Maybe you should train a little more?{g}
+M343	You've got the nerve, but not the technique.{g}
+M344	Phew! I feel so much better.{g}
+M345	You're still just a kid.{g}
+M346	Aww, you're still just a cute little beginner.{g}
+M347	You're still just a little tot.{g}
+M348	I didn't get this old for nothing!{g}
+M349	Win or lose, it makes no difference to me.{p}As long as I can race monsters, I'm happy.{g}
+M350	I told ye I had the skills, didn't I?{g}
+M351	Even if I told ye, sonny, it might just be wasted on ye.{g}
+M352	Huh? You're this weak?{p}Tch! What a letdown!{g}
+M353	How do you win tournaments with skills like these?{p}It's a mystery...{g}
+M354	Too bad for you.{p}You've no chances left. Best turn back now.{g}
+M376	Man, you're weak, bro.{g}
+M377	Heh! Easy win!{g}
+M378	This is why I can't quit bet racing!{g}
+M379	Yahoo!{g}
+M380	I did it! I beat {h0}!{g}
+M381	Heh... I win.{g}
+M382	You're still green, dear.{g}
+M383	Challenging me with skills like that...{p}What an idiot.{g}
+M384	Weak. So weak...{g}
+M385	Thanks for your business!{g}
+M386	Yes! I won!{g}
+M387	Man, you're weak! You're no match for me, bro!{g}
+M388	Ooh! This is the best!{g}
+M389	Woohoo! I won!{g}
+M390	If you're that bad at this, I don't think asking will do you any good.{g}
+M391	I've still got it, eh?{g}
+M392	So only weaklings are going to {c12} this year, huh?{g}
+M393	Yes! I won!{g}
+M394	Did that make for a nice memory?{g}
+M395	Bet races are the best!{g}
+M396	Mmm! I just love the thrill!{g}
+M397	I actually won! I can't believe it!{g}
+M398	I'm on a roll this year! That's three in a row!{g}
+M399	Oh my... I won...{p}What a wonderful souvenir!{g}
+M400	You'll never beat that old lady with skills like those.{p}Well, go ahead and try.{g}
+M401	I didn't even want this monster!{g}
+M402	How can you be this weak with that many trophies?{g}
+M403	Hiyaaa! I won!{p}All right! Now I'm satisfied! See you, {h0}!{g}
+M426	WELCOME, baby! This is the Mix Shop!{p}How can I HELP you? You here for a Mix?{g}
+M427	SEE YOU again, baby! Come back real soon!{g}
+M428	You got ONLY ONE monster, baby! No way I can Mix that!{p}Get yourself two or more and COME BACK again!{p}See you soon!{g}
+M429	You got ZERO monsters I can Mix, baby!{p}Can't Mix with that!{p}COME BACK again! See you soon!{g}
+M430	You got ONLY ONE monster I can Mix, baby!{p}Can't Mix with that!{p}COME BACK again! See you soon!{g}
+M431	Here are ALL the monsters you can Mix, baby!{g}
+M432	You SELECT the monster! Go on, take your pick!
+M433	OH, you! So IN-DE-CI-SIVE! Make up your mind, boy!{p}You came here to Mix, didn't you?
+M434	SELECT the NEXT one, baby! Pick one more!{g}
+M435	This COMBINATION makes {s0}, baby!
+M436	Hmmm... What'll it make? Won't know till we TRY, baby!
+M437	Hmmm...{p}If you Mix these two,{p}looks like you'll get {s0}. You've had that one before!{p}You still wanna Mix, baby?{g}
+M438	I'm gonna Mix {s0} and {s1}!{p}Are you OKAY with that? Really, truly sure?{g}
+M439	OKAY! Then let's get MIXING!{p}Hand {s0} and {s1} over to me, baby!{g}
+M440	{h0} put {s0} and {s1}{p}in the mixer!{e17}{g}
+M441	{s0} and...{g}
+M442	{s0}...{g}
+M443	It's MIXING time!{g}
+M444	All right! It's DONE!{p}Looks like what we got here is {s0}, baby!{g}
+M445	OKAY! This one's NAME is {s0}! It's settled!{p}Come on back anytime you feel like Mixing!{p}SEE YOU again, baby!{g}
+M446	You're quitting on me, baby?
+M447	What's this one's NAME gonna be?{g}
+M448	Please enter a name.
+M449	Please choose a name.
+M450	Give it a NAME, baby!
+M451	You OKAY with this NAME?
+M452	Is this name OK?
+M453	Ooh, that NAME's no good.{p}SORRY, baby! NAME it AGAIN!{p}Gotta ask you to pick another one!{g}
+M454	You can't use this name. Please choose another.{g}
+M455	At long last! {s0} is about to begin!
+M456	First up, {m0}! Who will win?
+M457	{s0} is just about to start!
+M458	The mighty winners of {m0} now take on {m1}!
+M459	Who will move on to the {m2}? This is {m1}!
+M460	Here come the {m1} racers for an even fiercer battle than {m0}!
+M461	The top is in sight! At last, the {m2}!
+M462	The winner goes to the {m3}! Who will it be?
+M463	May both race without regrets! The {m2} starts soon!
+M464	We've come this far! The {m3}! Who will win?
+M465	Who will win {s0}? Here come the racers for the {m3}!
+M466	The very last race of {s0} this year! Expect the best!
+M467	First, on the near side, {s0}'s monster! Here's {s1}!
+M468	And on the far side, {s0}'s monster! Here's {s1}!
+M469	The race is about to start!
+M470	Start!
+M471	Whoa! The terrain is about to change to {s0}!
+M472	{h0} lost the bet race and had to hand over {s0}!{g}
+M473	Whoa! {s0} sent out {s1}!
+M474	And that's the finish! {h0} wins!
+M475	And that's the finish! The opponent wins!
+M476	You lost............ ... ...{g}
+M477	Good luck to both, and aim for the course record!
+M478	Two strong racers! We may see a course record!
+M479	Which monster will run first?
+M480	{h0} won {s0} yen in prize money!{g}
+M481	{h0} got {s0} yen!{g}
+M482	{h0} won {s0} in the bet race!{g}
+M483	{s0} gained experience from {s1}!{g}
+M484	Thanks to the {i59}, {s0} gained experience without racing!{g}
+M485	How was it? A good test of your skills? Come back anytime you want another!{g}
+M486	{h0} won the match against {s0}!!{g}
+M487	{h0} lost the match against {s0}...{g}
+M488	...Oh! What's this?!
+M489	...Whoa!
+M490	...And now...
+M491	They're off, neck and neck!
+M492	{s0} gets off to a flying start!
+M493	{s0} sends out {s1}!
+M494	There it is! {s0}'s {s1}!
+M495	Whoa! They're trading Skills!
+M496	{s0}'s barrier cancels {s1}!
+M497	{s0} has given up!
+M498	The terrain is about to change!
+M499	{s0} is almost at the finish!
+M500	The finish line is getting close!
+M501	Will it end like this?
+M502	Finish!! The winner is {s0}!
+M505	{s0} takes the lead!
+M506	Can {s0} get past?
+M507	{s0} is pulling away!
+M508	{s1} can't keep up!
+M509	{s0} is leaving {s1} behind!
+M510	{s1} is being left behind!
+M511	{s0} is fast!
+M512	{s1} has caught {s0}!
+M513	Caught up with {s0}!
+M514	Can {s1} catch up?
+M515	{s1} is closing in!
+M516	{s1} is closing in on {s0}!
+M517	{s1} is narrowing the gap!
+M518	The gap is slowly closing!
+M519	They're running side by side!
+M520	There's nothing between them!
+M521	What a close race!
+M522	{s1} can't catch up!
+M523	{s0} is hanging on!
+M524	{s0} and {s1}: the gap isn't closing!
+M525	{s0} is keeping its distance!
+M526	Hello!{p}Are your monsters getting tired?
+M527	Oh dear, we can't have that...{p}Let us take their tiredness away.{g}
+M528	Your monsters are completely refreshed!{p}Please come by anytime your monsters are tired!{g}
+M529	Please come by anytime your monsters are tired!{g}
+M530	Which slot?
+M531	There is no memory card in slot {s0}.{g}
+M532	The memory card in slot {s0} is damaged.{p}Insert another memory card in slot {s0}, or...{g}
+M533	The memory card in slot {s0} is not formatted.{p}Format the memory card. Is that OK?
+M534	Formatted the memory card in slot {s0}.{g}
+M535	Could not format the memory card in slot {s0}.{g}
+M536	The memory card was removed.{g}
+M537	A memory card was inserted. Checking again.{g}
+M538	Where will you save?
+M539	There are not enough free blocks on the memory card in slot {s0}.{g}
+M540	This file will be erased and replaced with your current game.{p}Is that OK?
+M541	Saving...
+M542	Game saved!{e17}{g}
+M543	Could not save.{g}
+M544	Save your current game.{p}Is that OK?
+M545	Checking the memory card...
+M546	Which slot?
+M547	There is no save data on the memory card.{g}
+M548	Which file will you load?
+M549	Load this file. Is that OK?
+M550	Loading from the memory card in slot {s0}...
+M551	Could not load the file.{g}
+M552	Formatting the memory card in slot {s0}...
+M553	The file is damaged.
+M554	There is no file.
+M555	Do not remove the memory card in slot {s0}.
+M556	The file is damaged.{g}
+M557	The course records have been updated. Save them to the memory card?
+M558	The memory card in slot {s0} is not formatted.{g}
+M559	The course records have been updated. Save them to the memory card?
+M560	Save a file that can be played on the PocketStation.
+M561	Load a file that can be played on the PocketStation.
+M562	Save a file that can't be played on the PocketStation.
+M563	Load a file that can't be played on the PocketStation.
+M564	There are not enough free blocks on the PocketStation in slot {s0}.{g}
+M565	There are not enough free blocks for a playable file.{g}
+M566	There is no playable file.{g}
+M567	The data you loaded is not on the memory card in {s0}.{p}The new course records could not be saved.{g}
+M568	Welcome! What can I do for you today?
+M569	Is there anything you'd like?
+M570	You don't seem to have any items...{g}
+M571	Which item would you like to sell?
+M572	We can't hold any more for you.{g}
+M573	Which item would you like us to hold?
+M574	We aren't holding any items for you...{g}
+M575	Which item would you like to take out?
+M576	We look forward to your next visit.{g}
+M577	You have {s0} yen right now.
+M578	You don't seem to have enough money...{g}
+M579	You can't carry any more items.{p}Please sell or throw something away and come back.{g}
+M580	How many?
+M581	Is that OK?
+M582	Thank you very much!{e7}{g}
+M583	I'm very sorry... We can't buy that item.{p}Please choose another one.{g}
+M584	You can't carry any more money.{p}I suggest you buy something before you sell.{g}
+M585	The {s0}?{p}We can buy that for {s1} yen.{p}Is that OK?
+M586	That comes to {s0} yen in all.{p}Is that OK?
+M587	The {s0}?{g}
+M588	Certainly.{e7}{g}
+M589	You can't carry any more items.{p}I suggest you sell some or have us hold them.{g}
+M590	Oh? I see you have a {s0}.{p}If you use the {s0}, it comes to {s1} yen.{p}Would you like to use it?
+M591	That will be {s0} yen, please.{g}
+M592	Is there anything else?
+M593	We're already holding 99 of this item: {s0}{p}Please choose another item.{g}
+M594	Cindy and Layla say they suddenly can't make it...{p}and that they're sorry.{g}
+M595	The news says that Cindy has been kidnapped.{g}
+M596	Cindy still hasn't been rescued.{p}That's what they're saying on the news.{g}
+M597	Cindy is talking with a big smile.{p}It looks like the case has been solved.{g}
+M600	Certainly.{g}
+M601	When you are ready to race,{p}please speak to the attendant by the wall.{g}
+M602	Please speak to me if you change your mind.{g}
+M603	{m0} is now in progress.{g}
+M604	{m1} is now in progress.{g}
+M605	The {m2} is now in progress.{g}
+M606	The {m3} will begin shortly.{g}
+M607	You don't seem to have signed in yet.{p}Please sign in at reception first.{g}
+M608	Congratulations on getting through {m0}!{g}
+M609	When you are ready for the next race,{p}please speak to me again.{g}
+M610	Congratulations on getting through {m1}!{g}
+M611	Congratulations on getting through the {m2}!{g}
+M612	Congratulations!{g}
+M613	There's a notice stuck up here...{g}
+M614	It's not switched on...{g}
+M615	{m0} is about to begin at last.{g}
+M616	Please go on through.{g}
+M617	{h0} signed in at reception!{e17}{g}
+M618	There doesn't seem to be anything good on TV.{g}
+M619	They're showing a program about the {r0}.{g}
+M620	They're showing a program about the {r1}.{g}
+M621	They're showing a program about the {r2}.{g}
+M622	They're showing a program about the {r3}.{g}
+M623	They're showing a program about {r4}.{g}
+M624	They're showing a program about the {r5}.{g}
+M625	They're showing a program about the {r6}.{g}
+M626	They're showing a program about the {r7}.{g}
+M627	They're showing a program about the {r8}.{g}
+M628	They're showing a program about the {r9}.{g}
+M629	They're showing a program about the {r10}.{g}
+M630	They're showing a program about the {r11}.{g}
+M631	It's lined with lots of difficult-looking books.{g}
+M632	Neatly folded clothes are put away inside.{g}
+M633	Portraits of past champions are on display.{g}
+M634	There's lots of monster racing gear here.{g}
+M635	Ah! It's the Kakkerakin Variety Hour! Imagine being able to watch it here!{g}
+M636	They're playing a video of the last tournament.{g}
+M637	The Kakkerakin Variety Hour is always a riot!{g}
+M638	... ...{g}
+M639	... ... ...{g}
+M640	Excuse me...{p}You don't seem to have signed in at reception yet...{g}
+M641	It looks like there's a monster inside.{p}Leave a monster at the ranch, then come back for this one.{g}
+M642	Ah! It's Granny Naoko's Porch Diary!{p}You'd love to sit down and read it, but not now. Be strong!{g}
+M643	Woof!{g}
+M644	Woof woof!{g}
+M645	Grrrowl!{g}
+M646	Meow, meow.{g}
+M647	Mew, mew.{g}
+M648	Meow!{g}
+M649	Cluck cluck cluck cluck.{g}
+M650	Bawk!{g}
+M651	Cock-a-doodle-doo!{g}
+M652	Peep...?{g}
+M653	Cheep cheep.{g}
+M654	Peep peep.{g}
+M655	Not bad.{g}
+M656	You got me!{g}
+M657	Darn... How could I lose to a kid like this...?{g}
+M658	After all that hard training... That's strange...{g}
+M659	You're pretty good.{g}
+M660	I had no idea you were this amazing...{g}
+M661	I had a feeling I was going to lose.{g}
+M662	Ngh! You're not half bad!{g}
+M663	Good thing I didn't bet anything.{g}
+M664	Losing really doesn't feel good...{g}
+M665	You're {h0}! No wonder I couldn't win.{g}
+M666	I just can't beat you, can I?{g}
+M667	You've got a cute face, but you can sure race!{g}
+M668	Wh-What amazing technique...{g}
+M669	I don't have much talent for monster racing, you see.{g}
+M670	Ah, it's great to be young.{g}
+M671	So all those trophies aren't just for show.{g}
+M672	Have I gone rusty...?{g}
+M673	All right! I'll tell ye about my discovery!{g}
+M674	Drifter 19
+M675	Drifter 20
+M676	Drifter 21
+M677	To think you could beat me...{p}Take what you find in the room.{p}I have no more need of it.{g}
+M678	Splendidly done. There, go on through.{g}
+M679	I lost just a moment ago, too. Haah... I'm so ashamed...{g}
+M680	I lose... You may go on ahead.{g}
+M681	Why...? Why did I lose...?{g}
+M682	I lost twice in a row...{p}Forget it... Just hurry up and go through...{g}
+M683	To think we'd all lose yet again...{p}It can't be helped. You may go on ahead.{p}Ah! That's right! There's something I forgot to tell you...{p}Well, you'll find out when you go on, so I'll keep it to myself.{g}
+M684	Kappy: Dang it! I lost again!{p}I even beat every master in this place!{p}So why can't I beat you, {h0}?!{p}Oh! I get it! You beat every master here too, {h0}!{p}That's it! That's gotta be it!{p}You really are good, {h0}.{p}All right! You win! I'll give back the {i8}!{p}It's inside that building there, so go and get it.{p}Well, take care!{g}
+M685	Not bad...{p}It hurts to say it, but you pass the test.{g}
+M686	If I hadn't been out of practice... I'd have won for sure...{g}
+M687	You've gotta be... kidding me...{g}
+M688	I got to race against {h0}! I'm happy even if I lost.{g}
+M689	That's {h0} for you. You beat me hands down...{g}
+M705	Boo hoo...{g}
+M706	Why...? But why?!{g}
+M707	Oh dear...{g}
+M708	I'm not gonna let it get me down.{g}
+M709	That {t44} is a really hard monster to come by, you know.{g}
+M710	Wh-What a disaster...{g}
+M711	I'm no match for you, bro!{g}
+M712	Oh well, fair's fair.{g}
+M713	You really can't judge a monster racer by his looks.{g}
+M714	No more bet races for me! I never want to lose again!{g}
+M715	Hey! Be gentle with me!{g}
+M716	Fine! It's yours! Just take it!{g}
+M717	Bet Race 12
+M718	Bet Race 13
+M719	You've won all kinds of tournaments...{p}I should never have challenged you to a bet race...{g}
+M720	Not bad, kid. I never thought I'd lose.{g}
+M721	Am I getting too old for this...?{g}
+M722	I thought it was odd how sure of yourself you were...{p}You're {h0}, the one who keeps winning tournaments!{g}
+M723	Aww, I lost...{g}
+M724	That's strange... I thought I could win...{g}
+M725	Bet Race 20
+M755	I'm soundly beaten...{g}
+M756	Benio: I lost... Me, of all people...{g}
+M757	Ness: Moi should have done more push-ups...{g}
+M758	Splendidly done. There, go on through.{g}
+M759	Oh dear, I lost.{g}
+M760	I lose. You may go on ahead.{g}
+M761	How could I... lose...?{g}
+M762	To think we'd all lose yet again...{p}It can't be helped. We'll let you through.{p}But my, kids these days really are strong...{g}
+M763	Kappy: If it were for Cindy, I could get a lot more serious.{g}
+M764	Ness: How strange...{p}Can't one win a monster race on beauty alone...?{g}
+M765	You want to know where that old man is, right? Hang on, I'll tell you.{g}
+M766	I'm not gonna let it get me down.{g}
+M767	Oh dear...{g}
+M768	You're pretty good.{g}
+M769	I didn't know you were this strong...{g}
+M770	Hang on a second, I'll tell you now.{g}
+M771	Not bad...{g}
+M772	So you've got more than just nerve...{g}
+M773	I lost, but somehow I feel calmer now.{g}
+M774	Hey! Be gentle with me!{g}
+M775	What amazing technique...{g}
+M776	You're so tough...{g}
+M777	There's just no beating youth.{g}
+M778	I don't mind losing one bit.{p}Just being able to race monsters is happiness enough for me.{g}
+M779	Have I gone rusty...?{g}
+M780	Sonny! You're good!{p}It'll be a pleasure to tell ye about my great discovery!{g}
+M781	That's {h0} for you. You beat me hands down...{g}
+M782	I'm a little surprised you're this good.{g}
+M783	To think you could beat me...{p}Take a look at the TV in the room. I'm sure something good will happen.{g}
+M784	Not bad...{p}It hurts to say it, but you pass the test.{g}
+M785	If I hadn't been out of practice... I'd have won for sure...{g}
+M786	You've gotta be... kidding me...{g}
+M787	I got to race against {h0}! I'm happy even if I lost.{g}
+M788	That's {h0} for you. You beat me hands down...{g}
+M789	That's strange... Those two were the strongest monsters around...{p}Fine, have it your way. I'll let you pass.{p}And while I'm at it, I'll quit pretending to be human.{g}
+M790	I suppose a newcomer like me never stood a chance...{g}
+M791	Reiko the Razor... Ah, how I miss those days...{g}
+M792	Well, shucks, I done lost...{g}
+M793	Waaah! I lost!{g}
+M794	I'll call this one my loss, for now.{g}
+M795	I was so close!{g}
+M796	Yelp! Yelp!{g}
+M797	You got me...{g}
+M798	I give up!{g}
+M799	OKAY. YOU MAY PASS.{g}
+M800	Producer... I'm sorry... Every one of us lost...{g}
+M801	Even I lost...? Who on earth is this kid...?{g}
+M805	I bow to your skill!{g}
+M806	Aw, give me a break...{g}
+M807	Well, I'll be. You got me.{g}
+M808	Darn! That was my favorite!{g}
+M809	You really are strong.{g}
+M810	Heh... I lost.{g}
+M811	I lost...{g}
+M812	That's my first loss in years...{g}
+M813	No wonder you win tournaments.{g}
+M814	I don't care if you take that one, anyway.{g}
+M815	Whaaah! I lost!{g}
+M816	I'm no match for you, bro!{g}
+M817	People who win tournaments really are strong...{g}
+M818	A loss is a loss. I won't make excuses.{g}
+M819	You look like you could make good use of this item.{g}
+M820	So I've lost, have I...?{g}
+M821	That's my first loss this year.{g}
+M822	I lost again.{g}
+M823	I lost, but it was fun.{g}
+M824	Well, that's how it goes.{g}
+M825	I don't mind losing. I got my thrill.{g}
+M826	I knew I'd lose...{g}
+M827	Whaaah! I lost!{g}
+M828	Thank you for racing me.{g}
+M829	I lost again...{g}
+M830	Now I've got fewer monsters... I should've known better...{g}
+M831	Wow, you're pretty good.{g}
+M832	I guess I just can't beat you, no matter what...{p}I'll give up challenging you...{g}

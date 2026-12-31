@@ -1,0 +1,164 @@
+# address, English. Literals only; the record tables are in tools/names.py and tools/tables.py
+800801e4	With you
+800801f0	(Empty)
+80080200	With you
+800825f8	OK
+80082604	Load
+800a3e28	Jump
+800a3e34	Cry
+800a3e40	Habitat
+800a3e4c	%2w/%2w
+800a3e58	%3w/%3w
+800a3e64	OK
+800a3e70	Monsters with you
+800a3e88	Boarded monsters
+800a3ea0	Rename a group
+800a3eb8	Release a monster
+800a3ed4	Swap monsters
+800a3eec	??????
+800a3efc	??????
+800a3f0c	Tournament
+800a3f18	Capture Race
+800a3f28	Street Race
+800a3f34	Victory
+800a3f40	Ending
+800a3f50	Racetrack
+800a3f5c	Mix Shop
+800a3f68	Cave
+800a3f74	Street Track
+800a3f80	Field
+800a3f8c	Country Theme
+800a3f9c	City Theme
+800a3fac	Opening
+800a3fbc	Cries
+800a3fc8	Music
+800a3fd4	Jukebox
+800a3fe8	Play
+800a3ff4	Max Stamina
+800a4008	Calm
+800a4014	Speed
+800a417c	Name it myself
+800a418c	%3w/%3w
+800a4198	Release
+800a41a4	Reorder
+800a41b0	ABC
+800a41bc	abc
+800a41ec	File 7
+800a41f8	File 6
+800a4204	File 5
+800a4210	File 4
+800a421c	File 3
+800a4228	File 2
+800a4234	File 1
+800a4240	Portable
+800a424c	Slot 2
+800a4258	Slot 1
+800a4264	MonsterRace
+800a427c	Damaged
+800a428c	%02w:%02w
+800a4298	Play Time
+800a42a8	Photos
+800a42b4	Trophies
+800a42c8	Slot %s
+800a42d4	 Blocks
+800a42e0	Choose how to save
+800a4328	Take out items
+800a433c	Store items
+800a43ac	OK
+800a43b8	Swap Monsters
+800a43d0	Change Players
+800a4400	Album
+800a440c	Monsters
+800a4418	Play Time
+800a4428	%02w:%02w
+800a4434	Photos
+800a4440	Trophies
+800a4454	Money
+800a4460	Jump
+800a446c	Balance
+800a4490	Board
+800a449c	Take along
+800a44a8	OK
+800a44b4	Course 3
+800a44c0	Course 2
+800a44cc	Course 1
+800a44d8	%02d:%02d:%02d
+800a44ec	??????
+800a453c	Keep racing
+800a454c	Give up
+800a455c	Give up
+800a4568	Swap
+800a4630	OK
+800a463c	Please wait a moment
+800a4658	Choose a hero{n}to enter
+800a468c	OK
+800a4698	Choose a course       Random
+800a46c0	Load the monsters{n}you will race with
+800a46f0	Player %s is choosing a record.{n}Player %s, please wait.{g}
+800a4738	There are no monsters. You can't{n}race with this data.{g}
+800a477c	Slot 1
+800a4788	Slot 2
+800a583c	Unknown
+800a5848	Guts
+800a5850	Fire
+800a5854	Ice
+800a585c	Water
+800a5864	Stone
+800a586c	Grass
+800a5874	Cancel
+800a587c	Skill
+800a588c	Cancel
+800a5894	Status
+800a58b8	Batch
+800a58c0	Cancel
+800a58d0	×%2w
+800a58d8	Ranch
+800a58e0	Stop
+800a58e8	Level
+800a58f0	Power
+800a5908	Toss
+800a5910	Use
+800a5928	No
+800a5930	Yes
+800a5938	×%2w
+800a5940	Cancel
+800a5948	Status
+800a5974	---
+800a5980	Cancel
+800a5988	Status
+800a5a30	Done
+800a5d74	Cancel
+800a5d7c	Records
+800a5d90	%3w
+800a5d98	×%2w
+800a5db0	%6lw¥
+800a5dbc	×%2w
+800a5dc8	Cancel
+800a5dd0	%5w¥
+800a5dd8	Sell
+800a5de0	Buy
+800a5e00	Cancel
+800a5e08	Status
+800a5e30	Cancel
+800a5e38	Player
+800a5e40	Records
+800a5e48	Items
+800a5e54	Load
+800a5e5c	Save
+800a5e64	%3w
+800a5e6c	×%2w
+800a5e74	%6lw¥
+800a5e7c	Guts
+800a5e84	Fire
+800a5e88	Ice
+800a5e90	Water
+800a5e98	Stone
+800a5ea0	Grass
+800a5ec4	Release
+800a5ecc	Status
+800a5ed4	Cancel
+800a5f14	Skill
+800a5f58	Cancel
+800a5f60	Status
+800a5fac	Cancel
+800a5fb4	Cancel
