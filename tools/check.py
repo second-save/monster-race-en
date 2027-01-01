@@ -7,6 +7,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); SEC = 2352
 OK = {'/SLPM_861.43'} | {'/DATA/' + n for n in ('MESSAGE.BIN', 'EVENT.BIN', 'FONT.BIN', 'RACE.BIN', 'OPENGRP.BIN', 'BACKCG.BIN', 'PARTS.BIN', 'MCX.BIN')}
 
 jobs = [subprocess.Popen([sys.executable, R + '/tools/wrap.py', 'check', os.path.basename(f)[:-4]], stdout=subprocess.PIPE, text=True) for f in sorted(glob.glob(R + '/script/tl/*.tsv'))]
+jobs.append(subprocess.Popen([sys.executable, R + '/tools/hazard.py'], stdout=subprocess.PIPE, text=True))
 jobs.append(subprocess.Popen([sys.executable, R + '/tools/exe_left.py'], stdout=subprocess.PIPE, text=True))
 a, b = (np.memmap(R + p, np.uint8, 'r') for p in ('/rom/monster.bin', '/build/monster-race-en.bin'))
 n = len(a) // SEC; assert len(b) % SEC == 0

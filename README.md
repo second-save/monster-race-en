@@ -19,7 +19,7 @@ You need your own copy of the game as a single `.bin` (MODE2/2352).
 | | Size | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
 | Original `.bin` | 198120720 | `a7f9df8c` | `48e2055f579100409a7ceff5f1b49104` | `94b96bb88d156bd7d06a491f9013fb439a36caa6` |
-| Patched `.bin` | 199150896 | `f27af92a` | `fe5300d1e68ffd1930dea22657be6681` | `6129b6c79999fefe7784187d20bdcd5030a7984b` |
+| Patched `.bin` | 199150896 | `388a3bfb` | `4a214d8d2798571a716e366573004cb0` | `28837df74722e173ed646d0cd4f00900fcfb7839` |
 
 ```
 xdelta3 -d -B 198120720 -s "Monster Race (Japan).bin" monster-race-en.xdelta "Monster Race (English).bin"
@@ -29,7 +29,7 @@ xdelta3 -d -B 198120720 -s "Monster Race (Japan).bin" monster-race-en.xdelta "Mo
 
 ## Known issues
 - Start a new game. Names typed in a Japanese save would show as wrong letters. Savestates from the Japanese disc will not work.
-- Tested in emulators only (PCSX-Redux, briefly DuckStation), by jumping to scenes. The story was not played from start to finish.
+- Tested in emulators only (PCSX-Redux and DuckStation), by jumping to scenes. The story was not played from start to finish.
 - PocketStation mini-game: only its memory card title is translated and it was not tested. Monster names shown on the PocketStation itself will probably be wrong.
 
 ## Building

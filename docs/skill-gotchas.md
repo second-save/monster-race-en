@@ -1,3 +1,5 @@
 - emulator-qa: emu.py on PCSX-Redux without --sav writes to the shared memcard1.mcd beside the emulator; always pass a blank card.
 - platform-ps1: PCSX-Redux has no second pad connected by default; for versus modes patch the pad reader index to 0 in RAM.
 - graphics: a sprite built from two strips may overlap on screen (7 px here); measure positions in a shot before splitting a word over them.
+- platform-ps1: PCSX-Redux hides load-delay hazards (`lw ra` / `jr ra` with no nop between). A build that passed every test there froze on a player's phone. Scan added code (`tools/hazard.py`) and run changed scenes in DuckStation too.
+- emulator-qa: duckstation-regtest needs `-setting Pad1/Type=DigitalController` or `-input` is ignored by this game; log levels are capitalised (`Warning`).

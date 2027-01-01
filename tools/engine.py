@@ -152,6 +152,7 @@ def widths(e):
         jal %#x
         nop
         lw ra, 16(sp)
+        nop                     ; load delay: ra still holds the old value here on the real CPU
         jr ra
         addiu sp, sp, 24"""
     cells7 = e.hook(f"""
@@ -242,8 +243,8 @@ def names(e):
     N = 7
     e.code(0x80022758, 'nop'); e.code(0x80022f38, 'nop')                       # length = bytes, not bytes / 2
     e.code(0x80022790, f'sltiu v0, a1, {N}'); e.code(0x800227ac, f'''
-        sw v0, 0x10(sp)
         lui a0, 0x800a
+        sw v0, 0x10(sp)
         jal {e.width:#x}
         addiu a0, a0, 0x61c8
         move a0, s0
