@@ -12,3 +12,4 @@ __pycache__/
 *.mcd
 *.sstate
 !tools/debug/blank.mcd
+/script/*.ja.json

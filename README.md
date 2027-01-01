@@ -2,6 +2,17 @@
 
 A fan translation of *Monster Race* (もんすたあ★レース, Koei 1998) for the PlayStation.
 
+![Monster Race in English](docs/media/monster-race-en.gif)
+
+| | | |
+|---|---|---|
+| ![](docs/media/01_title.png) | ![](docs/media/02_map.png) | ![](docs/media/04_race.png) |
+| ![](docs/media/06_cup.png) | ![](docs/media/07_cup2.png) | ![](docs/media/03_race_intro.png) |
+| ![](docs/media/08_status.png) | ![](docs/media/09_species.png) | ![](docs/media/10_mix.png) |
+| ![](docs/media/05_lesson.png) | ![](docs/media/11_town.png) | ![](docs/media/12_staff.png) |
+
+## Translation status
+
 | Part | Status |
 |---|---|
 | Story, townspeople, quizzes, race commentary, menus, messages | English |
@@ -15,6 +26,7 @@ No honorifics. Text is proportional.
 
 ## Applying the patch
 You need your own copy of the game as a single `.bin` (MODE2/2352).
+Download `monster-race-en.xdelta` from the [Releases page](https://github.com/second-save/monster-race-en/releases/latest) and apply it with [xdelta3](https://github.com/jmacd/xdelta) or Delta Patcher.
 
 | | Size | CRC32 | MD5 | SHA-1 |
 |---|---|---|---|---|
@@ -34,5 +46,7 @@ xdelta3 -d -B 198120720 -s "Monster Race (Japan).bin" monster-race-en.xdelta "Mo
 
 ## Building
 Python with `capstone pillow numpy` in `.venv`, your disc as `rom/monster.bin`, then `tools/release.sh`. Notes: `docs/`.
+
+Support: [ko-fi.com/second_save](https://ko-fi.com/second_save)
 
 Unofficial fan work, not affiliated with Koei Tecmo. No game data is included. Translated with AI assistance (Claude) and checked in emulators.

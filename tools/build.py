@@ -122,6 +122,7 @@ def events(disc, blocks):
 
 def main():
     ident = sys.argv[1:] == ['identity']; os.makedirs(R + '/build', exist_ok=True)
+    if not os.path.exists(R + '/script/message.ja.json'): import extract; extract.main()
     disc = Disc(ROM); rd = lambda n: disc.read('/DATA/' + n)
     if ident:
         blocks = [b[:48] + b''.join(text.section(b, k) for k in range(6)) for b in text.events()]
